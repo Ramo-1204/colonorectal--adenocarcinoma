@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171a18"><meta name="description" content="An interactive, evidence-led guide to colorectal adenocarcinoma: tumour development, pathology, molecular biology, diagnosis and treatment.">
+<title>Colorectal Adenocarcinoma — A Clinical & Molecular Atlas</title>
+<style>
+:root{--ink:#20221e;--muted:#77786f;--paper:#eee9df;--paper2:#e4ded2;--dark:#171a18;--dark2:#202521;--sand:#c5ad89;--bronze:#947b59;--line:rgba(45,43,36,.14);--glass:rgba(255,255,255,.10);--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65}a{color:inherit}button{font:inherit}.shell{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}.muted{color:var(--muted)}.dark{background:var(--dark);color:#eee9df}.light{background:var(--paper);color:var(--ink)}
+.nav{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;padding:10px 13px 10px 18px;border:1px solid rgba(255,255,255,.17);border-radius:18px;background:rgba(22,25,23,.72);backdrop-filter:blur(24px) saturate(150%);-webkit-backdrop-filter:blur(24px) saturate(150%);box-shadow:0 12px 36px #0002;color:#f2eee5}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:27px;height:27px;border:1px solid #c5ad89;border-radius:50%;display:grid;place-items:center;color:#c5ad89;font-family:var(--serif);font-size:17px}.brand-name{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#d2d0c7;font-size:.72rem;letter-spacing:.04em;transition:.2s}.navlinks a:hover{color:#fff}.nav-cta{border:1px solid #9b896e;border-radius:12px;padding:8px 12px;text-decoration:none;font-size:.7rem;color:#e9dfce}.menu-btn{display:none;border:1px solid #ffffff38;color:white;background:transparent;border-radius:10px;padding:7px 10px}
+.hero{min-height:790px;position:relative;overflow:hidden;display:flex;align-items:center;padding:150px 0 90px;background:radial-gradient(ellipse at 75% 52%,#76654d 0,#4b473b 23%,transparent 52%),linear-gradient(115deg,#171a18 5%,#242722 55%,#38372e 100%);color:#f0ebdf}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,20,18,.88),rgba(17,20,18,.28) 65%,rgba(17,20,18,.06)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpath d='M0 650 Q350 430 690 590 T1600 430 L1600 900 L0 900Z' fill='%23b49a75' opacity='.35'/%3E%3Cpath d='M0 720 Q400 540 800 700 T1600 570 L1600 900 L0 900Z' fill='%23d4bd96' opacity='.23'/%3E%3Cpath d='M0 800 Q400 650 900 790 T1600 680 L1600 900 L0 900Z' fill='%23e2cfac' opacity='.12'/%3E%3C/svg%3E") center bottom/cover no-repeat;opacity:.95}.hero:after{content:"";position:absolute;width:620px;height:620px;border:1px solid #c6b08c22;border-radius:50%;right:-90px;top:120px;box-shadow:0 0 0 45px #c6b08c0b,0 0 0 90px #c6b08c08,0 0 0 140px #c6b08c06}.hero-inner{position:relative;z-index:1;max-width:760px}.hero .eyebrow{color:#c9b38e;margin-bottom:18px}.project-credit{display:inline-flex;flex-wrap:wrap;align-items:center;gap:9px 13px;margin:0 0 25px;padding:10px 14px;border:1px solid #c9b38e55;border-radius:12px;background:linear-gradient(110deg,#ffffff12,#ffffff05);backdrop-filter:blur(12px);color:#e8dfce;font-size:.67rem;letter-spacing:.09em;text-transform:uppercase}.project-credit strong{color:#d9c29c;font-weight:700}.project-credit .credit-dot{width:3px;height:3px;border-radius:50%;background:#bba27c;display:inline-block}.footer-credit{margin-top:22px;padding-top:17px;border-top:1px solid #ffffff24;color:#c9c2b3;font-size:.75rem;line-height:1.8}.footer-credit strong{color:#d8c29e;font-weight:600}.footer-credit span{display:block;color:#a9a69a;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}.hero h1{font-size:clamp(3.2rem,8vw,7.4rem);line-height:.94;margin:0 0 28px;max-width:850px}.hero h1 span{color:#c9b38e;font-style:italic}.hero-copy{font-size:1rem;color:#d0cec4;max-width:560px;line-height:1.8}.hero-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:12px;text-decoration:none;font-size:.76rem;font-weight:700;letter-spacing:.04em;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#d0b995;color:#1d211e}.btn-ghost{border:1px solid #ffffff50;color:#f2eee5;background:#ffffff0b;backdrop-filter:blur(12px)}.hero-meta{display:flex;gap:30px;margin-top:72px;padding-top:22px;border-top:1px solid #ffffff30;max-width:650px}.hero-meta strong{display:block;font-family:var(--serif);font-size:1.55rem;font-weight:400;color:#d4bd96}.hero-meta small{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#bbb9af}
+.section{padding:112px 0}.section-head{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:end;margin-bottom:52px}.section-head h2{font-size:clamp(2.5rem,5vw,4.7rem);line-height:1;margin:13px 0 0}.section-head p{max-width:590px;color:var(--muted);margin:0}.kicker{color:var(--bronze)}.dark .kicker{color:#c8b18b}.dark .muted{color:#aaa99f}
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.feature-panel{padding:34px;border-radius:22px;background:#e3dccf;border:1px solid #fff8;min-height:280px}.feature-panel h3{font:2rem var(--serif);margin:8px 0 14px}.stat-panel{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:24px;border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;justify-content:space-between;min-height:130px}.stat strong{font:2.2rem var(--serif);color:#927b5a}.stat span{font-size:.72rem;color:var(--muted);max-width:180px}
+.anatomy{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}.anatomy-art{min-height:410px;border-radius:24px;background:linear-gradient(145deg,#262a25,#424237);position:relative;overflow:hidden;display:grid;place-items:center}.anatomy-art:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #c7b18c55;border-radius:50%;box-shadow:0 0 0 30px #c7b18c0c,0 0 0 70px #c7b18c0a}.anatomy-art svg{position:relative;z-index:1;width:80%;max-width:360px;filter:drop-shadow(0 12px 24px #0006)}.anatomy-copy h3{font:2.6rem var(--serif);line-height:1.05;margin:0 0 18px}.anatomy-copy p{color:var(--muted)}.anatomy-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{border:1px solid var(--line);padding:7px 11px;border-radius:99px;font-size:.68rem;color:#625f55}
+.pathway{background:#1c211e}.pathway .section-head p{color:#b5b3a9}.pathway-layout{display:grid;grid-template-columns:300px 1fr;gap:22px}.path-tabs{display:flex;flex-direction:column;gap:8px}.path-tab{border:1px solid #ffffff20;background:#ffffff06;color:#d6d2c7;text-align:left;padding:17px 18px;border-radius:14px;cursor:pointer;transition:.2s}.path-tab span{display:block;font-size:.62rem;letter-spacing:.15em;color:#b49c76;margin-bottom:4px}.path-tab strong{font:1.15rem var(--serif);font-weight:400}.path-tab.active{background:#d0b995;color:#1d211e;border-color:#d0b995}.path-tab.active span{color:#66563f}.path-detail{border:1px solid #ffffff24;border-radius:22px;padding:34px;background:linear-gradient(135deg,#ffffff0e,#ffffff04);min-height:320px}.path-detail h3{font:2.2rem var(--serif);margin:0 0 10px}.path-detail p{color:#c3c0b5;max-width:700px}.sequence{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:26px 0}.sequence .node{padding:11px 14px;border:1px solid #c4ad86;border-radius:10px;color:#e4d5bc;font-size:.75rem;background:#c4ad8610}.sequence .arrow{color:#a8916e}.path-note{font-size:.72rem;color:#aaa99e;border-top:1px solid #ffffff20;padding-top:17px}
+.histology-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.h-card{border:1px solid var(--line);border-radius:18px;padding:24px;min-height:220px;background:#f3efe7;transition:.25s}.h-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #2621160c}.h-card .number{font:1.6rem var(--serif);color:#a48b66}.h-card h3{font:1.35rem var(--serif);margin:13px 0 8px}.h-card p{font-size:.82rem;color:var(--muted);margin:0}.histology-foot{margin-top:20px;padding:18px 22px;background:#ded6c8;border-radius:14px;font-size:.8rem;color:#615d53}
+.photo-heading{margin:42px 0 16px;display:flex;justify-content:space-between;align-items:end;gap:20px}.photo-heading h3{font:2rem var(--serif);margin:0}.photo-heading p{font-size:.76rem;color:var(--muted);max-width:470px;margin:0}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo-card{margin:0;background:#f8f5ee;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #30291d08}.photo-card a.photo-link{display:block;overflow:hidden;background:#ded8cc}.photo-card img{display:block;width:100%;height:245px;object-fit:cover;transition:transform .45s ease}.photo-card a.photo-link:hover img{transform:scale(1.035)}.photo-card figcaption{padding:16px 17px 18px}.photo-card figcaption strong{display:block;font:1.12rem var(--serif);margin-bottom:5px}.photo-card figcaption span{display:block;font-size:.72rem;color:#77746a;line-height:1.55}.photo-card figcaption a{color:#806b4e;text-decoration:underline;text-underline-offset:2px}.photo-credit{font-size:.65rem!important;margin-top:7px;color:#8b877c!important}.micro-section{background:#1a1f1c;color:#eee9df}.micro-section .section-head p{color:#b9b7ad}.micro-intro{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}.micro-note{border:1px solid #ffffff20;border-radius:18px;padding:23px;background:#ffffff08}.micro-note h3{font:1.4rem var(--serif);color:#d6c19e;margin:0 0 8px}.micro-note p{font-size:.82rem;color:#c1beb3;margin:0}.micro-section .photo-card{background:#252b26;border-color:#ffffff20}.micro-section .photo-card figcaption strong{color:#eee9df}.micro-section .photo-card figcaption span{color:#c0bdb2}.micro-section .photo-card figcaption a{color:#d5bd96}.micro-section .photo-heading p{color:#b9b7ad}
+
+.clinical{background:#e2dbcf}.clinical-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.clinical-card{background:#f0ece4;border:1px solid #fff;border-radius:18px;padding:25px}.clinical-card h3{font:1.5rem var(--serif);margin:0 0 8px}.clinical-card p{font-size:.82rem;color:#77746a;margin:0}.warning{margin-top:18px;padding:22px 24px;border-radius:16px;background:#282d28;color:#eee9df;display:flex;gap:16px;align-items:flex-start}.warning b{color:#d0b995}.warning p{margin:0;color:#c8c5ba;font-size:.82rem}
+.diagnostic-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.diag{padding:26px;border-radius:18px;border:1px solid var(--line);background:#f4f0e8}.diag .icon{font:1.7rem var(--serif);color:#a48a63}.diag h3{font:1.35rem var(--serif);margin:8px 0}.diag p{color:var(--muted);font-size:.82rem;margin:0}.stage-wrap{margin-top:50px}.stage-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stage{background:#202521;color:#eee9df;border-radius:16px;padding:20px 18px;border:1px solid #ffffff15;cursor:pointer;text-align:left;transition:.2s}.stage:hover,.stage.active{background:#bca47e;color:#1c211e}.stage strong{display:block;font:2.2rem var(--serif);font-weight:400}.stage span{font-size:.72rem}.stage-info{margin-top:12px;border:1px solid var(--line);border-radius:15px;padding:20px 22px;min-height:86px;color:#67645a;font-size:.85rem}
+.molecular{background:#1a1f1c;color:#eee9df}.molecular .section-head p{color:#b9b7ad}.molecular-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.m-card{border:1px solid #ffffff22;border-radius:18px;padding:26px;background:#ffffff08}.m-card h3{font:1.5rem var(--serif);margin:0 0 8px;color:#d6c19e}.m-card p{font-size:.82rem;color:#c1beb3;margin:0}.m-card .gene{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.gene span{border:1px solid #bda68170;border-radius:8px;padding:5px 9px;font-size:.67rem;color:#e1d3bb}.biomarker{margin-top:50px}.bio-table{width:100%;border-collapse:collapse;font-size:.78rem}.bio-table th{text-align:left;color:#cbb58f;font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;padding:14px;border-bottom:1px solid #ffffff35}.bio-table td{padding:15px 14px;border-bottom:1px solid #ffffff1c;color:#d2cfc5;vertical-align:top}.bio-table td:first-child{color:#e4d5bc;font-weight:700}
+.treatment-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.treat-tab{border:1px solid var(--line);border-radius:99px;padding:10px 16px;background:transparent;cursor:pointer;color:#5e5b52;font-size:.75rem}.treat-tab.active{background:#202521;color:#eee9df;border-color:#202521}.treat-panel{background:#e2dbcf;border-radius:20px;padding:30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;min-height:230px}.treat-panel h3{font:2rem var(--serif);margin:0 0 10px}.treat-panel p{font-size:.84rem;color:#69665c;margin:0}.treat-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.treat-item{padding:15px;background:#f3efe7;border-radius:12px;font-size:.78rem;color:#625f56}.treat-item b{display:block;color:#282b26;margin-bottom:4px}.resistance{background:#202521;color:#eee9df}.resistance .section-head p{color:#bdbab0}.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.res-card{padding:25px;border:1px solid #ffffff22;border-radius:18px;background:#ffffff08}.res-card h3{font:1.35rem var(--serif);color:#d4bd96;margin:0 0 8px}.res-card p{font-size:.8rem;color:#c1beb5;margin:0}.future{margin-top:18px;padding:25px;border-radius:18px;background:linear-gradient(100deg,#c5ad89,#a58d68);color:#20231f;display:grid;grid-template-columns:1fr 1.2fr;gap:30px}.future h3{font:2rem var(--serif);margin:0}.future p{font-size:.82rem;margin:0;color:#37372f}
+.references{background:#e3dccf}.ref-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ref{display:flex;gap:14px;padding:17px;border:1px solid #cfc6b7;border-radius:14px;text-decoration:none;transition:.2s}.ref:hover{background:#f4f0e8;transform:translateY(-2px)}.ref-num{font:1.3rem var(--serif);color:#9b825d}.ref strong{display:block;font:1rem var(--serif);margin-bottom:4px}.ref small{font-size:.7rem;color:#77746b;display:block}.footer{background:#171a18;color:#d5d0c4;padding:48px 0}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:end}.footer h2{font:2rem var(--serif);margin:8px 0}.footer p{color:#aaa99f;font-size:.75rem;max-width:520px;margin:0}.footer-mark{font:2.5rem var(--serif);color:#bda681}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.smallcaps{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase}.divider{height:1px;background:var(--line);margin:32px 0}
+@media(max-width:850px){.photo-grid{grid-template-columns:1fr 1fr}.micro-intro{grid-template-columns:1fr}.photo-card img{height:220px}.photo-heading{display:block}.photo-heading p{margin-top:8px}.navlinks{display:none;position:absolute;top:58px;left:0;right:0;padding:18px;background:rgba(22,25,23,.95);border:1px solid #ffffff25;border-radius:16px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}.section-head,.anatomy,.intro-grid,.pathway-layout,.treat-panel,.future{grid-template-columns:1fr;gap:24px}.path-tabs{display:grid;grid-template-columns:1fr 1fr}.histology-grid,.clinical-grid,.res-grid{grid-template-columns:1fr 1fr}.stage-grid{grid-template-columns:1fr 1fr}.hero{min-height:700px}.hero-meta{gap:18px}.section{padding:82px 0}}
+@media(max-width:560px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:230px}.shell{width:min(100% - 30px,var(--max))}.hero{min-height:690px;padding-top:130px}.hero h1{font-size:3.45rem}.hero-meta{display:grid;grid-template-columns:1fr 1fr;margin-top:48px}.stat-panel,.histology-grid,.clinical-grid,.diagnostic-grid,.molecular-grid,.res-grid,.ref-list{grid-template-columns:1fr}.path-tabs{grid-template-columns:1fr}.path-detail{padding:24px}.treat-list{grid-template-columns:1fr}.bio-table{font-size:.68rem}.bio-table td,.bio-table th{padding:10px 7px}.footer-row{display:block}.footer-mark{margin-top:22px}.section-head h2{font-size:3rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Living atlas layer */
+#scrollProgress{position:fixed;z-index:30;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#9c8260,#ead8b8);box-shadow:0 0 12px #d2b98d;pointer-events:none}
+.hero{isolation:isolate}.hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.48;pointer-events:none}.hero-inner{z-index:2}
+.anatomy-art{perspective:1100px;isolation:isolate;background:radial-gradient(ellipse at 50% 45%,#535044 0,#292d27 56%,#20241f 100%)}.model-viewer{position:relative;z-index:2;width:100%;height:470px;display:grid;place-items:center;cursor:grab;touch-action:pan-y;perspective:1000px;user-select:none}.model-viewer:active{cursor:grabbing}.webgl-model{display:block;width:100%;height:100%;touch-action:none;outline:none;cursor:grab;filter:drop-shadow(0 20px 22px #0006)}.colon-model{width:100%;height:100%}.model-orbit,.tissue-orbit{position:absolute;width:66%;aspect-ratio:1;border:1px solid #d3bd9850;border-radius:50%;box-shadow:0 0 0 25px #d3bd9808,0 0 0 55px #d3bd9806;pointer-events:none}.anatomy-art .anatomy-fallback{display:none}.anatomy-art:after{content:'DRAG TO ROTATE  ·  3D ANATOMY';position:absolute;z-index:3;bottom:17px;left:20px;font-size:.57rem;letter-spacing:.16em;color:#d6c19e;opacity:.8}.anatomy-art .anatomy-fallback{display:none}
+.live-section{background:#171c19;color:#eee9df;overflow:hidden;position:relative}.live-section:before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;right:-220px;top:8%;background:radial-gradient(circle,#9c79502a,transparent 68%);pointer-events:none}.live-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;position:relative}.tumour-stage{height:510px;position:relative;border:1px solid #ffffff20;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#51493d 0,#252b25 55%,#151a17 100%);box-shadow:inset 0 0 70px #0005}.tissue-viewer{height:100%;min-height:0;cursor:grab}.tissue-viewer:active{cursor:grabbing}#tissueModel{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 18px 20px #0006)}.tissue-orbit{width:65%;border-color:#d3bd9830;box-shadow:0 0 0 28px #d3bd9808,0 0 0 58px #d3bd9805}.stage-caption{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;gap:12px;pointer-events:none}.stage-caption span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#d4c09d}.live-copy h3{font:clamp(2.2rem,4vw,3.6rem)/1.02 var(--serif);margin:0 0 16px}.live-copy>p{color:#bbb9af;max-width:520px}.growth-controls{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}.growth-btn{border:1px solid #ffffff35;border-radius:999px;padding:9px 13px;background:#ffffff08;color:#ddd6c8;font-size:.7rem;cursor:pointer;transition:.25s}.growth-btn.active,.growth-btn:hover{background:#cfb58d;color:#1b201c;border-color:#cfb58d}.growth-info{border-left:2px solid #b99e75;padding:4px 0 4px 16px;color:#c9c5b9;font-size:.82rem;min-height:74px}.live-hint{font-size:.62rem;color:#9d9b91;letter-spacing:.08em;margin-top:18px}
+.float-label{position:absolute;z-index:4;padding:7px 10px;border:1px solid #ffffff2a;border-radius:999px;background:#ffffff13;backdrop-filter:blur(15px);color:#e6dac5;font-size:.62rem;letter-spacing:.05em;animation:labelFloat 4.5s ease-in-out infinite}.float-label.one{top:18%;left:7%}.float-label.two{right:7%;top:35%;animation-delay:-1.5s}.float-label.three{bottom:25%;left:12%;animation-delay:-3s}@keyframes labelFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.path-detail .node{animation:nodeIn .55s both;animation-delay:calc(var(--i,0)*.09s)}@keyframes nodeIn{from{opacity:0;transform:translateY(9px) scale(.96)}to{opacity:1;transform:none}}
+.sequence .node{position:relative;overflow:hidden}.sequence .node:after{content:'';position:absolute;inset:-50% auto -50% -60%;width:35%;background:linear-gradient(90deg,transparent,#ffffff40,transparent);transform:skewX(-20deg);animation:nodeShine 5s ease-in-out infinite}@keyframes nodeShine{0%,70%,100%{left:-60%}35%{left:130%}}
+.m-card,.h-card,.clinical-card,.diag,.res-card{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease}.m-card:hover,.h-card:hover,.clinical-card:hover,.diag:hover,.res-card:hover{transform:translateY(-5px) rotateX(1deg);box-shadow:0 20px 44px #0002}
+@media(max-width:850px){.photo-grid{grid-template-columns:1fr 1fr}.micro-intro{grid-template-columns:1fr}.photo-card img{height:220px}.photo-heading{display:block}.photo-heading p{margin-top:8px}.live-grid{grid-template-columns:1fr}.tumour-stage{height:390px}.anatomy-art .model-viewer{height:370px}}
+@media(max-width:560px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:230px}.tumour-stage{height:330px}.stage-caption{left:13px;right:13px;bottom:12px}.stage-caption span{font-size:.52rem}.anatomy-art .model-viewer{height:330px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.float-label,.sequence .node:after{animation:none!important}}
+
+
+/* Visual refinement: restrained academic editorial design + visible glass UI */
+.nav{top:18px;background:rgba(20,23,21,.38);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(30px) saturate(175%);-webkit-backdrop-filter:blur(30px) saturate(175%);box-shadow:0 8px 32px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.12);border-radius:14px}
+.nav:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.09),transparent 42%);}
+.navlinks a,.brand,.nav-cta,.menu-btn{position:relative;z-index:1}
+.nav-cta{background:rgba(255,255,255,.07);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:rgba(255,255,255,.28);border-radius:8px}
+.hero{background:linear-gradient(112deg,#171a18 0%,#242722 62%,#34342d 100%)}
+.hero:before{background:linear-gradient(90deg,rgba(17,20,18,.72),rgba(17,20,18,.18) 72%,rgba(17,20,18,.02)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpath d='M0 690 Q430 600 780 680 T1600 620 L1600 900 L0 900Z' fill='%23b49a75' opacity='.19'/%3E%3Cpath d='M0 790 Q450 710 900 780 T1600 730 L1600 900 L0 900Z' fill='%23d4bd96' opacity='.12'/%3E%3C/svg%3E") center bottom/cover no-repeat;opacity:.9}
+.hero:after{display:none}
+.hero-canvas{opacity:.18!important}
+.project-credit{display:block;width:max-content;max-width:100%;margin:0 0 28px;padding:0;border:0;border-radius:0;background:none;backdrop-filter:none;color:#c9c2b3;font-size:.69rem;letter-spacing:.045em;text-transform:none;line-height:1.6}
+.project-credit strong{color:#e0cba7;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.project-credit .credit-dot{width:2px;height:2px;background:#9f927a;vertical-align:middle;margin:0 3px}
+.hero h1{letter-spacing:-.055em}
+.btn{border-radius:7px}
+.btn-primary{background:#c8b28f;color:#1d211e;box-shadow:none}
+.btn-ghost{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.32);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.float-label{display:none}
+.feature-panel,.path-detail,.photo-card,.h-card,.stat,.anatomy-art,.live-grid .tumour-stage{border-radius:12px}
+.path-detail{background:rgba(255,255,255,.055);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.photo-card{box-shadow:0 5px 18px rgba(38,33,22,.055)}
+.footer-credit{max-width:330px}
+@media(max-width:560px){.nav{top:9px}.project-credit{font-size:.64rem}.hero:after{display:none}}
+
+
+/* Editorial cover redesign */
+.hero-editorial{min-height:min(900px,100svh);padding:142px 0 84px;display:flex;align-items:center;color:#eee9df;background:#171c19;position:relative;isolation:isolate;overflow:hidden}
+.hero-editorial:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#171c19 0%,#1b211d 54%,#20251f 100%)}
+.hero-editorial:after{content:"";position:absolute;z-index:-1;right:-15vw;top:8%;width:58vw;height:78%;border-left:1px solid rgba(220,204,173,.12);transform:skewX(-12deg);background:linear-gradient(90deg,transparent,rgba(210,190,153,.035),transparent)}
+.hero-grain{position:absolute;inset:0;z-index:-1;opacity:.12;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);gap:clamp(42px,7vw,110px);align-items:center;position:relative;z-index:2}
+.hero-copy-column{max-width:650px}.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:52px;color:#b9b5a9}.hero-topline .eyebrow{font-size:.62rem;letter-spacing:.19em;color:#c5b28f}.hero-edition{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#8f958b}
+.hero-editorial .project-credit{display:flex;align-items:center;gap:10px;margin:0 0 25px;color:#c6c0b3;font-size:.73rem;letter-spacing:.025em}.hero-editorial .project-credit strong{color:#d5bd94;letter-spacing:.12em;font-size:.68rem}.hero-editorial .project-credit .credit-dot{width:3px;height:3px;background:#a78f69;border-radius:50%;margin:0 3px}
+.hero-editorial h1{font-size:clamp(4rem,7.2vw,7.4rem);line-height:.91;letter-spacing:-.065em;margin:0 0 28px;font-weight:400}.hero-editorial h1 em{font-style:italic;color:#c9b58f}.hero-deck{font-size:1.02rem;line-height:1.85;color:#c0c2b9;max-width:510px;margin:0}
+.hero-editorial .hero-actions{display:flex;align-items:center;gap:28px;margin-top:35px}.hero-editorial .btn{border-radius:4px;padding:14px 19px;font-size:.72rem;letter-spacing:.055em}.hero-editorial .btn-primary{background:#c9b58f;color:#1c211d}.hero-text-link{font-size:.72rem;text-decoration:none;color:#d2c8b5;border-bottom:1px solid #8e8067;padding:0 0 5px}.hero-text-link span{padding-left:7px}
+.hero-byline{display:flex;align-items:center;gap:12px;margin-top:65px;color:#8f958b;font-size:.63rem;letter-spacing:.035em}.hero-byline strong{color:#c6b18b;font-weight:600}.byline-rule{width:34px;height:1px;background:#a68f6c}
+.hero-visual-column{position:relative;max-width:620px;width:100%;justify-self:end}.hero-specimen{position:relative;border:1px solid rgba(222,211,188,.22);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));backdrop-filter:blur(22px) saturate(125%);-webkit-backdrop-filter:blur(22px) saturate(125%);box-shadow:0 28px 80px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.13);overflow:hidden}
+.specimen-top,.specimen-bottom{display:flex;justify-content:space-between;gap:10px;padding:15px 18px;color:#aaa99d;font-size:.55rem;letter-spacing:.13em;text-transform:uppercase}.specimen-top{border-bottom:1px solid rgba(255,255,255,.12)}.specimen-bottom{border-top:1px solid rgba(255,255,255,.12);color:#c5b28f;letter-spacing:.07em;text-transform:none;font-size:.61rem}
+.hero-model-wrap{height:440px;position:relative;background:radial-gradient(ellipse at 50% 50%,rgba(173,139,99,.17),transparent 62%)}.hero-model-wrap:before{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(208,188,151,.17);border-radius:50%;left:19%;top:8%;box-shadow:0 0 0 34px rgba(208,188,151,.025),0 0 0 70px rgba(208,188,151,.018)}.hero-model-wrap .model-viewer{height:100%;cursor:grab;touch-action:pan-y}.hero-model-wrap .webgl-model{filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.hero-glass-note{margin:15px 0 0 auto;width:88%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:15px;padding:15px 17px;border:1px solid rgba(255,255,255,.18);background:rgba(232,225,210,.075);backdrop-filter:blur(25px) saturate(150%);-webkit-backdrop-filter:blur(25px) saturate(150%);box-shadow:0 12px 35px rgba(0,0,0,.16);color:#c5c2b7;font-size:.67rem;line-height:1.55}.glass-note-index{font-size:.57rem;letter-spacing:.12em;color:#cbb58f;white-space:nowrap}.glass-note-arrow{font-size:1.1rem;color:#d0bd9a}
+.hero-foot{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:min(var(--max),calc(100% - 48px));display:flex;justify-content:space-between;gap:12px;padding-top:13px;border-top:1px solid rgba(255,255,255,.14);font-size:.53rem;letter-spacing:.15em;color:#7e857c}
+@media(max-width:900px){.hero-editorial{padding:125px 0 90px;min-height:auto}.hero-layout{grid-template-columns:1fr;gap:45px}.hero-copy-column{max-width:760px}.hero-topline{margin-bottom:35px}.hero-visual-column{justify-self:start;max-width:680px}.hero-model-wrap{height:390px}.hero-byline{margin-top:42px}}
+@media(max-width:560px){.hero-editorial{padding:112px 0 82px}.hero-layout{gap:34px}.hero-topline{margin-bottom:29px;align-items:flex-start}.hero-edition{font-size:.52rem;text-align:right}.hero-editorial h1{font-size:clamp(3.5rem,15vw,5.2rem)}.hero-deck{font-size:.9rem}.hero-editorial .hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.hero-byline{margin-top:38px;align-items:flex-start;line-height:1.6}.hero-model-wrap{height:310px}.specimen-top,.specimen-bottom{font-size:.47rem;padding:12px}.hero-glass-note{width:100%;grid-template-columns:auto 1fr auto;padding:12px;font-size:.61rem}.hero-foot{width:calc(100% - 30px);font-size:.43rem;letter-spacing:.08em}}
+
+
+/* Layout guard: keep the cover copy and 3D viewer in independent grid tracks. */
+.hero-editorial .hero-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(28px,5vw,76px);
+  align-items:center;
+  width:min(var(--max),calc(100% - 64px));
+}
+.hero-editorial .hero-copy-column,
+.hero-editorial .hero-visual-column{min-width:0;max-width:none;width:100%;}
+.hero-editorial .hero-copy-column{position:relative;z-index:2;padding-right:clamp(0px,1.5vw,22px)}
+.hero-editorial .hero-visual-column{position:relative;z-index:1;justify-self:stretch}
+.hero-editorial .hero-specimen{width:100%;min-width:0}
+.hero-editorial .hero-model-wrap{width:100%;min-width:0;overflow:hidden;isolation:isolate}
+.hero-editorial .hero-model-wrap .model-viewer{width:100%;min-width:0;height:clamp(320px,36vw,440px);overflow:hidden}
+.hero-editorial .hero-model-wrap canvas{position:relative;z-index:1;display:block;width:100%!important;height:100%!important;max-width:100%;}
+.hero-editorial .hero-model-wrap .model-orbit{z-index:0}
+.hero-editorial .hero-copy-column h1,
+.hero-editorial .hero-copy-column p,
+.hero-editorial .hero-copy-column .hero-actions{position:relative;z-index:2;overflow-wrap:normal;}
+@media(max-width:980px){
+ .hero-editorial .hero-layout{grid-template-columns:minmax(0,1fr);gap:38px;width:min(760px,calc(100% - 48px))}
+ .hero-editorial .hero-copy-column{padding-right:0}
+ .hero-editorial .hero-visual-column{max-width:680px;justify-self:center}
+ .hero-editorial .hero-model-wrap .model-viewer{height:390px}
+}
+@media(max-width:560px){
+ .hero-editorial .hero-layout{width:calc(100% - 32px);gap:28px}
+ .hero-editorial .hero-model-wrap .model-viewer{height:300px}
+}
+
+
+/* Real uploaded GLB + strict hero column containment */
+.hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);width:100%}
+.hero-copy-column,.hero-visual-column{min-width:0;width:100%;max-width:none}
+.hero-copy-column{max-width:610px}
+.hero-editorial h1{font-size:clamp(3.35rem,6.1vw,6.4rem);overflow-wrap:normal}
+.hero-deck{max-width:470px}
+.hero-visual-column{max-width:590px;justify-self:end}
+.hero-specimen{width:100%;min-width:0}
+.hero-model-wrap{height:clamp(330px,38vw,455px);min-width:0;overflow:hidden}
+.hero-model-wrap .model-viewer{width:100%;height:100%;min-width:0;display:block;position:relative;overflow:hidden}
+.real-colon-model{display:block;width:100%;height:100%;background:radial-gradient(ellipse at 50% 48%,rgba(186,139,110,.16),rgba(23,28,25,0) 67%);--poster-color:transparent;outline:none}
+.real-colon-model::part(default-progress-bar){height:2px;background:#c9b58f}
+.real-colon-model::part(default-progress-mask){background:rgba(255,255,255,.08)}
+.model-loading{color:#c9b58f;font:500 .65rem/1.4 sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:1rem}
+.hero-glass-note{width:94%;max-width:540px}
+@media(max-width:900px){
+ .hero-layout{grid-template-columns:minmax(0,1fr);gap:36px}
+ .hero-copy-column{max-width:720px}
+ .hero-visual-column{justify-self:start;max-width:680px}
+ .hero-model-wrap{height:390px}
+}
+@media(max-width:560px){
+ .hero-layout{gap:30px}
+ .hero-editorial h1{font-size:clamp(3.25rem,14vw,4.9rem)}
+ .hero-model-wrap{height:310px}
+ .hero-glass-note{width:100%}
+}
+
+.model-attribution{padding:0 18px 11px;text-align:right;color:rgba(197,194,183,.58);font-size:.52rem;letter-spacing:.035em}\n
+/* CINEMATIC EXHIBITION INTERACTIONS */
+.colon-explorer,.virtual-microscope,.molecular-simulator,.tnm-explorer,.diagnostic-workstation{
+  margin-top:34px;padding:clamp(20px,3vw,32px);border:1px solid rgba(150,129,94,.22);
+  background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(236,229,214,.48));
+  box-shadow:0 18px 48px rgba(38,34,27,.06);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)
+}
+.colon-explorer{background:rgba(232,224,207,.075);border-color:rgba(255,255,255,.16);color:#ddd5c5;margin-top:0;border-top:0}
+.explorer-label,.slide-tag,.case-step{display:flex;justify-content:space-between;gap:12px;font-size:.58rem;letter-spacing:.16em;color:#bda77f;text-transform:uppercase}
+.explorer-label span{color:#888f85}
+.colon-region-buttons{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 10px}
+.region-chip,.slide-choice,.glass-action{border:1px solid rgba(190,169,131,.34);background:rgba(255,255,255,.055);color:inherit;padding:9px 12px;font:inherit;font-size:.68rem;cursor:pointer;transition:.25s}
+.region-chip:hover,.region-chip.active,.slide-choice:hover,.slide-choice.active,.glass-action:hover{background:rgba(196,173,133,.18);border-color:#c6ad82;color:#e5d3ae}
+.colon-explorer p{font-size:.72rem;line-height:1.6;color:#b8b9ad;margin:8px 0 0;max-width:650px}
+.tissue-play-row{display:flex;align-items:center;gap:14px;margin:0 0 14px;color:#b8b9ad;font-size:.68rem}
+.tissue-play-row .glass-action{color:#d6c5a4}
+.virtual-microscope{background:#171c19;color:#e9e4d9;border-color:rgba(255,255,255,.13);margin-top:42px}
+.microscope-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}
+.microscope-heading h3,.simulator-intro h3,.tnm-explorer h3,.diagnostic-workstation h3{font-size:clamp(1.8rem,3vw,2.7rem);margin:8px 0}
+.microscope-heading p,.simulator-intro p,.tnm-explorer>p,.diagnostic-workstation>p{max-width:650px;color:#aaa99d;font-size:.83rem;line-height:1.7;margin:0}
+.microscope-controls{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.microscope-controls button{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#e7ddc8;padding:8px 12px;cursor:pointer}
+.microscope-controls span{min-width:46px;text-align:center;font-size:.67rem;color:#c8b58f}
+.microscope-workspace{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,.7fr);min-height:360px;border:1px solid rgba(255,255,255,.13);background:#0e1210}
+.slide-stage{position:relative;overflow:hidden;min-height:360px;cursor:grab;touch-action:none;background:#090c0a}
+.slide-stage img{position:absolute;width:100%;height:100%;object-fit:contain;left:0;top:0;transform-origin:center;user-select:none;pointer-events:none;transition:transform .12s ease-out}
+.slide-crosshair{position:absolute;inset:50% auto auto 50%;width:18px;height:18px;transform:translate(-50%,-50%);opacity:.0;border:1px solid rgba(255,255,255,.65);border-radius:50%;pointer-events:none}
+.slide-sidebar{padding:25px 22px;border-left:1px solid rgba(255,255,255,.12)}
+.slide-sidebar h4{font:1.35rem Georgia,serif;color:#e7d7b9;margin:16px 0 10px}
+.slide-sidebar p{font-size:.76rem;line-height:1.7;color:#aaa99d}
+.slide-selector{display:grid;gap:8px;margin-top:22px}
+.slide-choice{text-align:left;color:#c5c1b6}
+.slide-hint{font-size:.59rem;letter-spacing:.07em;color:#8c9188;margin-top:22px}
+.slide-lightbox{display:none;position:fixed;z-index:9999;inset:0;background:rgba(7,9,8,.96);align-items:center;justify-content:center;padding:5vw}
+.slide-lightbox.open{display:flex}
+.slide-lightbox img{max-width:94vw;max-height:90vh;object-fit:contain}
+.slide-lightbox button{position:absolute;right:25px;top:15px;background:transparent;border:0;color:#fff;font-size:2.5rem;cursor:pointer}
+.simulator-intro{margin-bottom:24px}
+.simulator-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:28px}
+.mutation-controls{display:grid;gap:8px}
+.mutation-toggle{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid rgba(150,129,94,.22);background:rgba(255,255,255,.45);cursor:pointer}
+.mutation-toggle input{accent-color:#987b4f;width:17px;height:17px}
+.mutation-toggle b,.mutation-toggle small{display:block}
+.mutation-toggle b{font-size:.77rem;color:#38382f}
+.mutation-toggle small{font-size:.65rem;color:#898477;margin-top:3px}
+.pathway-output{padding:25px;background:#1b211d;color:#e7e0d2;display:flex;flex-direction:column;justify-content:center;min-height:240px}
+.pathway-track{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.pathway-track i{color:#b69d70;font-style:normal}
+.path-node{padding:8px 12px;border:1px solid rgba(255,255,255,.18);font-size:.63rem;letter-spacing:.08em;color:#9b9d91}
+.path-node.active{background:rgba(198,173,130,.18);border-color:#c6ad82;color:#e4d0aa}
+.pathway-output h4{font:1.45rem Georgia,serif;margin:0 0 10px;color:#d8c39d}
+.pathway-output p{font-size:.78rem;line-height:1.7;color:#b8b9ae;margin:0}
+.pathway-caveat{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:.62rem;color:#8e958a;line-height:1.5}
+.tnm-explorer{background:#f1ede4}
+.tnm-controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.tnm-controls label{font-size:.66rem;letter-spacing:.08em;color:#80745f;text-transform:uppercase}
+.tnm-controls select{display:block;width:100%;margin-top:8px;padding:12px;border:1px solid #cfc5b2;background:#fffdf8;color:#333;font:inherit;font-size:.9rem}
+.tnm-result{padding:20px 22px;background:#1b211d;color:#e8e1d4;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center}
+.tnm-result span{color:#c9b58f;font-size:.62rem;letter-spacing:.14em}
+.tnm-result strong{font:1.5rem Georgia,serif}
+.tnm-result p{grid-column:1/-1;margin:0;color:#b9b9ae;font-size:.78rem;line-height:1.6}
+.tnm-note{display:block;margin-top:12px;color:#898273;font-size:.62rem;line-height:1.5}
+.diagnostic-workstation{background:#1b211d;color:#e9e4d9;border-color:rgba(255,255,255,.13)}
+.diagnostic-workstation>p{margin-bottom:22px}
+.case-file{display:grid;grid-template-columns:.75fr 1.25fr;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.035)}
+.case-facts{display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:1px;background:rgba(255,255,255,.1)}
+.case-facts div{padding:18px;background:#202721}
+.case-facts span{display:block;font-size:.55rem;letter-spacing:.14em;color:#bba47b;margin-bottom:9px}
+.case-facts b{font:1.05rem Georgia,serif;color:#e5dfd2}
+.case-question{padding:25px}
+.case-question h4{font:1.45rem Georgia,serif;line-height:1.35;color:#e7d7b9;margin:12px 0 18px}
+.case-options{display:grid;gap:8px}
+.case-options button{padding:12px 14px;text-align:left;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.16);color:#d7d2c6;font:inherit;font-size:.75rem;cursor:pointer}
+.case-options button:hover{border-color:#c5ad83;background:rgba(197,173,131,.1)}
+.case-options button.correct{border-color:#87a88a;background:rgba(91,139,96,.15)}
+.case-options button.incorrect{border-color:#b97b70;background:rgba(153,79,67,.13)}
+.case-feedback{min-height:44px;padding:12px 0;color:#b9b7aa;font-size:.72rem;line-height:1.6}
+#caseNext{color:#d8c39d}
+#caseNext:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:800px){.microscope-workspace,.simulator-grid,.case-file{grid-template-columns:1fr}.slide-sidebar{border-left:0;border-top:1px solid rgba(255,255,255,.12)}.slide-stage{min-height:300px}.microscope-heading{align-items:flex-start;flex-direction:column}.tnm-controls{grid-template-columns:1fr}.case-facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.colon-region-buttons{gap:5px}.region-chip{padding:8px;font-size:.6rem}.tnm-result{grid-template-columns:1fr}.tnm-result p{grid-column:1}.microscope-controls{flex-wrap:wrap}}
+
+
+/* Refined TNM staging workbench */
+.tnm-explorer{background:linear-gradient(145deg,#f5f1e8,#e9e2d4);border:1px solid rgba(130,111,79,.25);padding:clamp(22px,3.5vw,38px);margin-top:30px;box-shadow:0 24px 60px rgba(40,34,25,.09)}
+.tnm-header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.tnm-header>div:first-child{max-width:700px}
+.tnm-explorer h3{font-size:clamp(2rem,3.5vw,3rem);margin:9px 0}
+.tnm-explorer>p,.tnm-header p{max-width:700px;color:#777264;font-size:.82rem;line-height:1.7;margin:0}
+.tnm-reset-wrap{flex:none}
+.tnm-reset-wrap .glass-action{color:#665b49;border-color:rgba(117,99,69,.35);background:rgba(255,255,255,.42)}
+.tnm-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:27px 0 18px}
+.tnm-controls label{display:flex;flex-direction:column;gap:7px;min-width:0;padding:16px;background:rgba(255,255,255,.54);border:1px solid rgba(132,111,76,.2)}
+.tnm-letter{font:italic 2rem Georgia,serif;color:#9b8056;line-height:1}
+.tnm-label{font-size:.7rem;font-weight:650;color:#4d493f}
+.tnm-controls select{width:100%;min-width:0;padding:11px 10px;border:1px solid #c9c0af;background:#fffdf8;color:#39372f;font:inherit;font-size:.72rem;border-radius:2px}
+.tnm-controls small{font-size:.62rem;line-height:1.5;color:#8b8476;min-height:2.8em}
+.tnm-result{padding:24px 26px;background:#1b211d;color:#e8e1d4;border:1px solid rgba(255,255,255,.12);display:block}
+.tnm-result-top{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.tnm-kicker{font-size:.58rem;letter-spacing:.15em;color:#a9a99c}
+.tnm-stage-pill{padding:7px 11px;border:1px solid rgba(204,181,140,.48);background:rgba(198,173,130,.12);color:#d8c39d;font-size:.62rem;letter-spacing:.12em;white-space:nowrap}
+.tnm-result-main{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:19px 0 9px}
+.tnm-result-main strong{font:clamp(2.2rem,4vw,3.2rem) Georgia,serif;color:#e6d5b6;font-weight:400}
+.tnm-result-main span{font-size:.75rem;letter-spacing:.08em;color:#c0b9a9}
+.tnm-result p{margin:0;color:#c1c0b5;font-size:.78rem;line-height:1.7;max-width:850px}
+.tnm-definition{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:.65rem;line-height:1.8;color:#a9aa9e}
+.tnm-footnotes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:15px}
+.tnm-footnotes p{font-size:.63rem;line-height:1.65;color:#817969;margin:0}
+.tnm-footnotes strong{color:#625a4b}
+@media(max-width:850px){.tnm-controls{grid-template-columns:1fr}.tnm-controls small{min-height:0}.tnm-header{align-items:flex-start;flex-direction:column}.tnm-footnotes{grid-template-columns:1fr}}
+
+</style>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+<div id="scrollProgress"></div>
+<nav class="nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="brand-mark">C</span><span class="brand-name">Clinical Atlas</span></a><div class="navlinks" id="navlinks"><a href="#overview">Overview</a><a href="#development">Development</a><a href="#pathology">Pathology</a><a href="#microbiology">Microbiology</a><a href="#diagnosis">Diagnosis</a><a href="#molecular">Molecular</a><a href="#tumour-lab">3D Lab</a><a href="#treatment">Treatment</a><a href="#references">References</a></div><a class="nav-cta" href="#overview">Explore the atlas ↗</a><button class="menu-btn" id="menuBtn" aria-label="Open navigation">Menu</button></nav>
+<header class="hero hero-editorial" id="top">
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="shell hero-layout">
+    <div class="hero-copy-column">
+      <div class="hero-topline"><span class="eyebrow">Badya University · Medicine</span><span class="hero-edition">Academic project / 2026</span></div>
+      <div class="project-credit"><strong>Subgroup C3</strong><span class="credit-dot"></span><span>Year 3 Medical Students</span></div>
+      <h1 class="serif">Colorectal<br><em>Adenocarcinoma</em></h1>
+      <p class="hero-deck">A clinical and molecular atlas of colorectal cancer — from normal mucosa and precursor lesions to invasion, diagnosis and treatment.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#overview">Enter the atlas <span>↗</span></a><a class="hero-text-link" href="#references">View scientific references <span>↗</span></a></div>
+      <div class="hero-byline"><span class="byline-rule"></span><span>Prepared by <strong>Subgroup C3</strong> · Year 3 Medicine · Badya University</span></div>
+    </div>
+    <div class="hero-visual-column">
+      <div class="hero-specimen">
+        <div class="specimen-top"><span>FIG. 01</span><span>GROSS ANATOMY</span><span>COLON / RECTUM</span></div>
+        <div class="hero-model-wrap"><div class="model-viewer colon-viewer" id="colonViewer" role="img" aria-label="Interactive three-dimensional model of the colon and rectum. Drag to rotate."><model-viewer class="real-colon-model" src="colon.glb" alt="Three-dimensional anatomical colon model" camera-controls auto-rotate rotation-per-second="12deg" interaction-prompt="none" shadow-intensity="1" exposure="1.05" environment-image="neutral" camera-orbit="0deg 75deg auto" min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 160deg auto" touch-action="pan-y"><div class="model-loading" slot="poster" id="colonModelStatus">Loading anatomical model…</div></model-viewer></div></div>
+        <div class="specimen-bottom"><span>Interactive anatomical model</span><span>Drag to rotate · Scroll to zoom</span></div><div class="model-attribution">3D model: “Colon” by iqcenter · Sketchfab · CC BY 4.0</div>
+
+      </div>
+      <div class="hero-glass-note"><span class="glass-note-index">01 / 08</span><span>Explore the disease across anatomy, pathology, microbiology and precision medicine.</span><span class="glass-note-arrow">↘</span></div>
+    </div>
+  </div>
+  <div class="hero-foot"><span>CLINICAL & MOLECULAR ATLAS</span><span>COLORECTAL ADENOCARCINOMA</span><span>SUBGROUP C3</span></div>
+</header>
+<main>
+<section class="section light" id="overview"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">01 / The disease</div><h2 class="serif">A cancer that<br>begins in the lining.</h2></div><p>Colorectal adenocarcinoma arises from the glandular epithelium of the colon or rectum. Most cases develop through the accumulation of genetic and epigenetic alterations, often beginning in a precursor polyp and progressing over years.</p></div><div class="intro-grid reveal"><div class="feature-panel"><div class="eyebrow kicker">The essential definition</div><h3>What is colorectal adenocarcinoma?</h3><p>It is a malignant epithelial tumour showing glandular differentiation, arising in the large bowel. The colon absorbs water from intestinal contents; the rectum stores faeces before defecation. Together they form the terminal portion of the digestive tract.</p><p class="muted">Adenocarcinoma accounts for the great majority of malignant tumours arising in the colon and rectum.</p></div><div class="stat-panel"><div class="stat"><strong>~95%</strong><span>of colorectal malignancies are adenocarcinomas</span></div><div class="stat"><strong>5–10y</strong><span>typical progression window described for many adenoma-derived cancers</span></div><div class="stat"><strong>Colon</strong><span>absorbs water and electrolytes from remaining intestinal contents</span></div><div class="stat"><strong>Rectum</strong><span>acts as a reservoir for stool before evacuation</span></div></div></div></div></section>
+<section class="section light" style="padding-top:20px"><div class="shell anatomy reveal"><div class="anatomy-copy"><div class="eyebrow kicker">Anatomy / orientation</div><h3 class="serif">One organ.<br>Different clinical patterns.</h3><p>The location of a tumour influences how it presents. Right-sided lesions may grow considerably before causing obstruction, while left-sided and rectal lesions more often produce changes in bowel habit or visible bleeding.</p><div class="anatomy-tags"><span class="tag">Caecum & ascending colon</span><span class="tag">Transverse colon</span><span class="tag">Descending & sigmoid colon</span><span class="tag">Rectum</span></div></div></div></section>
+<section class="section pathway dark" id="development"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">02 / Tumour development</div><h2 class="serif">Two routes.<br>One destination.</h2></div><p>Colorectal carcinogenesis is not a single linear process. The conventional adenoma–carcinoma sequence and the serrated pathway are major routes, with overlapping molecular events and variable progression.</p></div><div class="pathway-layout reveal"><div class="path-tabs" role="tablist"><button class="path-tab active" data-path="conventional" role="tab" aria-selected="true"><span>PATHWAY 01</span><strong>Conventional adenoma–carcinoma</strong></button><button class="path-tab" data-path="serrated" role="tab" aria-selected="false"><span>PATHWAY 02</span><strong>Serrated pathway</strong></button><button class="path-tab" data-path="msi" role="tab" aria-selected="false"><span>PATHWAY 03</span><strong>Mismatch repair / MSI</strong></button></div><div class="path-detail" id="pathDetail" role="tabpanel"><div class="eyebrow kicker">Chromosomal instability · CIN</div><h3 class="serif">The conventional sequence</h3><p>Often begins with APC inactivation, disrupting regulation of β-catenin and activating WNT signalling. Further alterations promote adenoma growth, dysplasia and eventual invasion.</p><div class="sequence"><span class="node">APC loss</span><span class="arrow">→</span><span class="node">KRAS activation</span><span class="arrow">→</span><span class="node">18q / SMAD loss</span><span class="arrow">→</span><span class="node">TP53 loss</span><span class="arrow">→</span><span class="node">Carcinoma</span></div><div class="path-note">Teaching model: the order is a simplified framework, not an obligatory sequence in every tumour.</div></div></div></div></section>
+<section class="section live-section" id="tumour-lab"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">Interactive model / tumour evolution</div><h2 class="serif">Watch the tissue<br>change.</h2></div><p>A real-time 3D mesh model of progression from normal glandular tissue through an adenomatous lesion to invasive growth. Rotate the model and select each stage to explore the structural changes.</p></div><div class="live-grid reveal"><div class="tumour-stage"><div class="model-viewer tissue-viewer" id="tissueViewer" role="img" aria-label="Interactive 3D cross-section of colonic tissue. Drag to rotate.">
+<canvas class="webgl-model" id="tissueCanvas" aria-label="Interactive three-dimensional tissue progression model"></canvas><div class="tissue-orbit"></div></div><div class="stage-caption"><span>LIVE 3D TISSUE MODEL</span><span id="modelStageLabel">01 / Normal mucosa</span></div></div><div class="live-copy"><div class="eyebrow kicker">From epithelium to invasion</div><h3 id="growthTitle">An organized lining.</h3><p id="growthLead">Normal colonic mucosa is arranged into regularly spaced tubular crypts, lined by glandular epithelium.</p><div class="tissue-play-row"><button type="button" id="tissuePlay" class="glass-action">▶ Play progression</button><span>Normal mucosa → adenoma → invasion</span></div><div class="growth-controls" role="group" aria-label="Tumour development stages"><button class="growth-btn active" data-growth="0">01 · Normal</button><button class="growth-btn" data-growth="1">02 · Adenoma</button><button class="growth-btn" data-growth="2">03 · Invasion</button></div><div class="growth-info" id="growthInfo">The epithelial architecture remains organized, with crypts extending toward the muscularis mucosae.</div><div class="live-hint">DRAG TO ORBIT · SCROLL TO ZOOM · SELECT A STAGE</div></div></div></div></section>
+<section class="section light" id="pathology"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">03 / Histopathology</div><h2 class="serif">Read the tumour<br>by its architecture.</h2></div><p>Histopathology establishes the tumour type, grade and features that influence prognosis. Invasion is defined by neoplastic glands crossing the muscularis mucosae into the submucosa.</p></div><div class="histology-grid reveal"><article class="h-card"><div class="number">01</div><h3>Conventional adenocarcinoma</h3><p>Infiltrative malignant glands, often with dirty necrosis and a desmoplastic stromal response. Prognosis depends on stage and grade.</p></article><article class="h-card"><div class="number">02</div><h3>Mucinous adenocarcinoma</h3><p>More than 50% extracellular mucin pools. Often associated with proximal location, MSI-high status and BRAF mutation.</p></article><article class="h-card"><div class="number">03</div><h3>Signet-ring cell carcinoma</h3><p>More than 50% signet-ring cells with displaced nuclei. A high-grade subtype associated with poor prognosis.</p></article><article class="h-card"><div class="number">04</div><h3>Medullary carcinoma</h3><p>Sheets of large eosinophilic cells, pushing borders and prominent tumour-infiltrating lymphocytes; associated with MSI-high.</p></article><article class="h-card"><div class="number">05</div><h3>Micropapillary & other rare forms</h3><p>Micropapillary pattern is associated with increased lymphovascular invasion and nodal spread. Other forms include serrated and cribriform comedo-type adenocarcinoma.</p></article><article class="h-card"><div class="number">06</div><h3>Grade & tumour budding</h3><p>Two-tier grading: low grade has ≥50% gland formation; high grade has less than 50%. Tumour budding, LVI and PNI add prognostic information.</p></article></div><div class="histology-foot reveal"><b>Key pathological threshold:</b> invasion into the submucosa (at least pT1) gives access to lymphatic channels and the potential for nodal spread. Mucosa-confined lesions do not have the same nodal metastatic potential.</div>
+<div class="photo-heading reveal"><h3>At the bench: gross & H&amp;E</h3><p>Real surgical and biopsy specimens. Open any image for a larger view; captions identify the specimen and image source.</p></div>
+<div class="photo-grid reveal">
+<figure class="photo-card"><a class="photo-link" href="https://wwwn.cdc.gov/phil/PHIL_Images/64/64_lores.jpg" target="_blank" rel="noopener"><img src="https://wwwn.cdc.gov/phil/PHIL_Images/64/64_lores.jpg" alt="Gross surgical specimen of colonic adenocarcinoma with napkin-ring configuration" loading="lazy"></a><figcaption><strong>Gross specimen · napkin-ring lesion</strong><span>Annular constricting adenocarcinoma in a resected colon segment — the classic apple-core / napkin-ring configuration.</span><span class="photo-credit">CDC / Dr. Edwin P. Ewing Jr. · Public domain · <a href="https://wwwn.cdc.gov/PHIL/Details.aspx?pid=64" target="_blank" rel="noopener">Image record &amp; attribution</a></span></figcaption></figure>
+<figure class="photo-card"><a class="photo-link" href="https://wwwn.cdc.gov/phil/PHIL_Images/868/868_lores.jpg" target="_blank" rel="noopener"><img src="https://wwwn.cdc.gov/phil/PHIL_Images/868/868_lores.jpg" alt="Hematoxylin and eosin photomicrograph of colonic adenocarcinoma" loading="lazy"></a><figcaption><strong>Microscopy · invasive adenocarcinoma</strong><span>H&amp;E photomicrograph of colonic adenocarcinoma, showing irregular malignant glandular structures.</span><span class="photo-credit">CDC / Dr. Edwin P. Ewing Jr. · Public domain · <a href="https://wwwn.cdc.gov/PHIL/Details.aspx?pid=868" target="_blank" rel="noopener">Image record &amp; attribution</a></span></figcaption></figure>
+<figure class="photo-card"><a class="photo-link" href="https://commons.wikimedia.org/wiki/Special:FilePath/Colon_adenocarcinoma_-_biopsy,_intermed._mag.1.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Colon_adenocarcinoma_-_biopsy,_intermed._mag.1.jpg" alt="H&E biopsy of colon adenocarcinoma showing angulated glands in desmoplastic stroma" loading="lazy"></a><figcaption><strong>Microscopy · desmoplastic stroma</strong><span>Biopsy showing angulated malignant glands and small cell clusters in desmoplastic stroma (H&amp;E).</span><span class="photo-credit">CoRus13 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Colon_adenocarcinoma_-_biopsy,_intermed._mag.1.jpg" target="_blank" rel="noopener">Image record &amp; licence</a></span></figcaption></figure>
+</div></div>
+<div class="virtual-microscope reveal" id="virtual-microscope">
+  <div class="microscope-heading"><div><div class="eyebrow kicker">DIGITAL SLIDE VIEWER</div><h3 class="serif">Virtual microscope.</h3><p>Inspect the real H&amp;E specimens. Zoom, pan and compare the tissue architecture.</p></div><div class="microscope-controls"><button type="button" id="zoomOut" aria-label="Zoom out">−</button><span id="zoomReadout">100%</span><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="resetSlide">Reset</button></div></div>
+  <div class="microscope-workspace">
+    <div class="slide-stage" id="slideStage"><img id="slideImage" src="https://wwwn.cdc.gov/phil/PHIL_Images/868/868_lores.jpg" alt="H&E microscopy of colonic adenocarcinoma"><div class="slide-crosshair" aria-hidden="true"></div></div>
+    <aside class="slide-sidebar"><span class="slide-tag">H&amp;E · HISTOPATHOLOGY</span><h4 id="slideTitle">Invasive adenocarcinoma</h4><p id="slideDescription">Irregular malignant glands infiltrate the surrounding tissue. Examine the glandular architecture and stromal response.</p><div class="slide-selector"><button type="button" class="slide-choice active" data-slide="0">01 · Invasive glands</button><button type="button" class="slide-choice" data-slide="1">02 · Desmoplasia</button></div><div class="slide-hint">Drag image to pan · Use + / − to zoom</div></aside>
+  </div>
+</div>
+</section>
+<section class="section micro-section" id="microbiology"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">04 / Microbiology & the tumour microenvironment</div><h2 class="serif">A microbial<br>ecosystem.</h2></div><p>The colonic microbiome is being studied as a contributor to colorectal carcinogenesis. Certain organisms and microbial products are associated with tumour development, inflammation and altered epithelial signalling — but no single bacterium explains most colorectal cancers.</p></div>
+<div class="micro-intro reveal"><article class="micro-note"><h3>Fusobacterium nucleatum</h3><p>An anaerobic, Gram-negative fusiform bacterium. Enrichment in some colorectal tumours has been associated with tumour progression, immune modulation and treatment response; association does not establish that it initiated the cancer.</p></article><article class="micro-note"><h3>ETBF &amp; pks+ E. coli</h3><p>Enterotoxigenic <i>Bacteroides fragilis</i> can produce B. fragilis toxin, while pks-positive <i>E. coli</i> can produce colibactin, a genotoxic compound. These mechanisms are under investigation as possible contributors in subsets of patients.</p></article></div>
+<div class="photo-heading reveal"><h3>Microbes under the microscope</h3><p>These are real CDC photomicrographs of cultured organisms — representative microbiology images, not tumour-tissue sections.</p></div>
+<div class="photo-grid reveal">
+<figure class="photo-card"><a class="photo-link" href="https://wwwn.cdc.gov/phil/PHIL_Images/2968/2968_lores.jpg" target="_blank" rel="noopener"><img src="https://wwwn.cdc.gov/phil/PHIL_Images/2968/2968_lores.jpg" alt="Photomicrograph of Fusobacterium nucleatum cultured on blood agar medium" loading="lazy"></a><figcaption><strong><i>Fusobacterium nucleatum</i></strong><span>CDC photomicrograph of cultured F. nucleatum, an anaerobic Gram-negative organism with slender fusiform morphology.</span><span class="photo-credit">CDC / Dr. V. R. Dowell Jr. · Public domain · <a href="https://wwwn.cdc.gov/PHIL/Details.aspx?pid=2968" target="_blank" rel="noopener">Image record &amp; attribution</a></span></figcaption></figure>
+<figure class="photo-card"><a class="photo-link" href="https://wwwn.cdc.gov/phil/PHIL_Images/29053/29053_lores.jpg" target="_blank" rel="noopener"><img src="https://wwwn.cdc.gov/phil/PHIL_Images/29053/29053_lores.jpg" alt="Gram-stained photomicrograph of Bacteroides fragilis" loading="lazy"></a><figcaption><strong><i>Bacteroides fragilis</i></strong><span>Gram-stained photomicrograph of Gram-negative B. fragilis rods. The CRC-related mechanism discussed above applies specifically to enterotoxigenic strains.</span><span class="photo-credit">CDC / Dr. Lillian V. Holdeman · Public domain · <a href="https://wwwn.cdc.gov/PHIL/Details.aspx?pid=29053" target="_blank" rel="noopener">Image record &amp; attribution</a></span></figcaption></figure>
+<figure class="photo-card"><a class="photo-link" href="https://wwwn.cdc.gov/phil/PHIL_Images/3067/3067_lores.jpg" target="_blank" rel="noopener"><img src="https://wwwn.cdc.gov/phil/PHIL_Images/3067/3067_lores.jpg" alt="Photomicrograph of Bacteroides fragilis subsp. fragilis" loading="lazy"></a><figcaption><strong><i>B. fragilis</i> · cultured isolate</strong><span>CDC photomicrograph of B. fragilis cultured in blood agar medium. Not all B. fragilis strains produce the enterotoxin.</span><span class="photo-credit">CDC / Dr. V. R. Dowell Jr. · Public domain · <a href="https://wwwn.cdc.gov/PHIL/Details.aspx?pid=3067" target="_blank" rel="noopener">Image record &amp; attribution</a></span></figcaption></figure>
+</div><p style="font-size:.72rem;color:#aaa99f;margin-top:22px">Interpretation note: the images document organism morphology in culture. They do not demonstrate bacteria inside a colorectal tumour or prove causation.</p></div></section>
+<section class="section clinical" id="clinical"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">05 / Clinical presentation</div><h2 class="serif">Location shapes<br>the presentation.</h2></div><p>Early disease may be asymptomatic. Symptoms depend largely on tumour location and extent, and can overlap with common benign gastrointestinal conditions.</p></div><div class="clinical-grid reveal"><article class="clinical-card"><div class="eyebrow kicker">Right colon</div><h3>Occult blood loss</h3><p>Iron-deficiency anaemia, tiredness, hidden bleeding and sometimes an abdominal mass.</p></article><article class="clinical-card"><div class="eyebrow kicker">Left colon</div><h3>Altered bowel habit</h3><p>Cramping pain, change in bowel habit, narrow stools, visible blood and possible obstruction.</p></article><article class="clinical-card"><div class="eyebrow kicker">Rectum</div><h3>Bleeding & tenesmus</h3><p>Fresh rectal bleeding, tenesmus and a sensation of incomplete evacuation.</p></article></div><div class="warning reveal"><div style="font:2rem Georgia;color:#d0b995">!</div><div><b>Warning signs that need medical assessment</b><p>Rectal bleeding, unexplained iron-deficiency anaemia, persistent change in bowel habit or unexplained weight loss should not be dismissed. Differential diagnoses include haemorrhoids, IBD, diverticular disease and IBS.</p></div></div></div></section>
+<section class="section light" id="diagnosis"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">06 / Diagnosis & staging</div><h2 class="serif">Confirm. Map.<br>Stage.</h2></div><p>Diagnosis combines endoscopic tissue confirmation with imaging and pathological assessment. CEA may support follow-up, but it is not a diagnostic test for colorectal cancer.</p></div><div class="diagnostic-grid reveal"><article class="diag"><div class="icon">01</div><h3>Colonoscopy + biopsy</h3><p>Visualizes the colon and rectum, identifies lesions and obtains tissue for histopathological confirmation.</p></article><article class="diag"><div class="icon">02</div><h3>CT chest, abdomen & pelvis</h3><p>Assesses distant spread and helps establish the extent of disease.</p></article><article class="diag"><div class="icon">03</div><h3>Pelvic MRI</h3><p>Used for local staging of rectal cancer, including assessment of the primary tumour and surrounding structures.</p></article><article class="diag"><div class="icon">04</div><h3>CEA & pathology</h3><p>CEA can be useful during follow-up. Histology, grade, lymphovascular invasion and mismatch-repair status add essential context.</p></article></div><div class="stage-wrap reveal"><div class="eyebrow kicker" style="margin-bottom:15px">Explore the stage groups</div><div class="stage-grid" role="tablist"><button class="stage active" data-stage="0"><strong>I</strong><span>T1–T2 · N0 · M0</span></button><button class="stage" data-stage="1"><strong>II</strong><span>T3–T4 · N0 · M0</span></button><button class="stage" data-stage="2"><strong>III</strong><span>Any T · N+ · M0</span></button><button class="stage" data-stage="3"><strong>IV</strong><span>Any T · Any N · M1</span></button></div><div class="stage-info" id="stageInfo">Stage I: the tumour has invaded into the bowel wall but there is no regional lymph-node involvement or distant metastasis.</div>
+<div class="tnm-explorer reveal" id="tnm-explorer">
+  <div class="tnm-header">
+    <div><div class="eyebrow kicker">STAGING WORKBENCH · AJCC 8TH EDITION</div><h3 class="serif">Build the stage.</h3>
+    <p>Select the primary tumour depth, regional nodal status and distant metastatic category. The stage group updates as you change each variable.</p></div>
+    <div class="tnm-reset-wrap"><button type="button" id="tnmReset" class="glass-action">Reset selections ↺</button></div>
+  </div>
+  <div class="tnm-controls">
+    <label><span class="tnm-letter">T</span><span class="tnm-label">Primary tumour</span>
+      <select id="tnmT">
+        <option value="1" selected>T1 · Submucosa</option>
+        <option value="2">T2 · Muscularis propria</option>
+        <option value="3">T3 · Through muscularis propria</option>
+        <option value="4a">T4a · Visceral peritoneum</option>
+        <option value="4b">T4b · Adjacent organs / structures</option>
+      </select>
+      <small>Depth of invasion by the primary tumour.</small>
+    </label>
+    <label><span class="tnm-letter">N</span><span class="tnm-label">Regional lymph nodes</span>
+      <select id="tnmN">
+        <option value="0" selected>N0 · No regional node metastasis</option>
+        <option value="1a">N1a · 1 positive node</option>
+        <option value="1b">N1b · 2–3 positive nodes</option>
+        <option value="1c">N1c · Tumour deposits only</option>
+        <option value="2a">N2a · 4–6 positive nodes</option>
+        <option value="2b">N2b · 7 or more positive nodes</option>
+      </select>
+      <small>Includes tumour deposits in the N1c category when nodes are otherwise negative.</small>
+    </label>
+    <label><span class="tnm-letter">M</span><span class="tnm-label">Distant metastasis</span>
+      <select id="tnmM">
+        <option value="0" selected>M0 · No distant metastasis</option>
+        <option value="1a">M1a · One distant organ / site</option>
+        <option value="1b">M1b · More than one organ / site</option>
+        <option value="1c">M1c · Peritoneal surface metastasis</option>
+      </select>
+      <small>M1c includes peritoneal metastasis, with or without other distant sites.</small>
+    </label>
+  </div>
+  <div class="tnm-result" aria-live="polite">
+    <div class="tnm-result-top"><span class="tnm-kicker">RESULTING ANATOMIC STAGE GROUP</span><span id="tnmStage" class="tnm-stage-pill">STAGE I</span></div>
+    <div class="tnm-result-main"><strong id="tnmSubstage">Stage I</strong><span id="tnmSummary">T1 · N0 · M0</span></div>
+    <p id="tnmExplanation">The tumour has invaded the submucosa, without regional lymph-node involvement or distant metastasis.</p>
+    <div class="tnm-definition" id="tnmDefinition">T1 · Submucosa | N0 · No regional lymph-node metastasis | M0 · No distant metastasis</div>
+  </div>
+  <div class="tnm-footnotes">
+    <p><strong>How to read this:</strong> T describes depth / local extension; N describes regional lymph-node involvement; M describes distant metastasis.</p>
+    <p>This is an educational stage-grouping aid based on AJCC 8th edition colorectal cancer categories. Final staging requires complete clinical and pathological information; it does not replace specialist staging.</p>
+  </div>
+</div></div></div>
+<div class="diagnostic-workstation reveal" id="diagnostic-workstation">
+  <div class="eyebrow kicker">CASE SIMULATOR · FICTIONAL PATIENT</div><h3 class="serif">The diagnostic workstation.</h3>
+  <p>A 62-year-old patient presents with fatigue, altered bowel habits and unexplained iron-deficiency anaemia. Review the findings and choose the next appropriate investigation.</p>
+  <div class="case-file">
+    <div class="case-facts"><div><span>AGE</span><b>62 years</b></div><div><span>HAEMOGLOBIN</span><b>Low</b></div><div><span>FERRITIN</span><b>Low</b></div><div><span>OCCULT BLOOD</span><b>Positive</b></div></div>
+    <div class="case-question"><span class="case-step">DECISION 01 / 03</span><h4 id="caseQuestion">Which investigation provides direct visualization and tissue for diagnosis?</h4><div id="caseOptions" class="case-options">
+      <button type="button" data-answer="0">CT abdomen and pelvis</button><button type="button" data-answer="1">Colonoscopy with biopsy</button><button type="button" data-answer="2">Serum CEA alone</button>
+    </div><div id="caseFeedback" class="case-feedback" aria-live="polite">Select an answer to continue.</div><button type="button" id="caseNext" class="glass-action" disabled>Continue case →</button></div>
+  </div>
+</div>
+</section>
+<section class="section molecular" id="molecular"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">07 / Molecular biology</div><h2 class="serif">The biology<br>behind the tumour.</h2></div><p>Genetic and epigenetic alterations disrupt epithelial growth, differentiation, DNA repair and apoptosis. Molecular classification helps explain tumour behaviour and increasingly guides treatment selection.</p></div><div class="molecular-grid reveal"><article class="m-card"><h3>CIN / MSS</h3><p>The most common molecular pattern. Chromosomal gains and losses accompany alterations such as APC, KRAS, SMAD4 and TP53. Usually mismatch-repair proficient.</p><div class="gene"><span>APC</span><span>KRAS / NRAS</span><span>SMAD4</span><span>TP53</span></div></article><article class="m-card"><h3>MSI-high / dMMR</h3><p>Defective mismatch repair allows replication errors to accumulate in microsatellites. May be inherited, as in Lynch syndrome, or sporadic through MLH1 promoter hypermethylation.</p><div class="gene"><span>MLH1</span><span>MSH2</span><span>MSH6</span><span>PMS2</span></div></article><article class="m-card"><h3>CIMP / serrated route</h3><p>Promoter CpG-island hypermethylation silences selected genes. Often associated with BRAF mutation; a subset develops MLH1 silencing and MSI-high disease.</p><div class="gene"><span>BRAF</span><span>MLH1 methylation</span><span>CIMP</span></div></article><article class="m-card"><h3>POLE-associated ultramutation</h3><p>Defective proofreading by DNA polymerase epsilon can produce an exceptionally high mutation burden in a small subset of colorectal carcinomas.</p><div class="gene"><span>POLE</span><span>POLD1</span><span>Hypermutation</span></div></article></div>
+<div class="molecular-simulator reveal" id="molecular-simulator">
+  <div class="simulator-intro"><div class="eyebrow kicker">INTERACTIVE PATHWAY LAB</div><h3 class="serif">Build a molecular route.</h3><p>Toggle molecular events to explore how combinations of alterations can shape colorectal tumour development. This is a teaching model, not a prediction tool.</p></div>
+  <div class="simulator-grid">
+    <div class="mutation-controls">
+      <label class="mutation-toggle"><input type="checkbox" data-mutation="apc" checked><span><b>APC loss</b><small>WNT / β-catenin activation</small></span></label>
+      <label class="mutation-toggle"><input type="checkbox" data-mutation="kras"><span><b>KRAS activation</b><small>MAPK growth signalling</small></span></label>
+      <label class="mutation-toggle"><input type="checkbox" data-mutation="tp53"><span><b>TP53 loss</b><small>Impaired DNA-damage response</small></span></label>
+      <label class="mutation-toggle"><input type="checkbox" data-mutation="mmr"><span><b>Mismatch-repair deficiency</b><small>Microsatellite instability</small></span></label>
+      <label class="mutation-toggle"><input type="checkbox" data-mutation="braf"><span><b>BRAF activation</b><small>MAPK / serrated route</small></span></label>
+      <button type="button" id="resetMutations" class="glass-action">Reset pathway</button>
+    </div>
+    <div class="pathway-output"><div class="pathway-track" id="pathwayTrack"><span class="path-node active">APC</span><i>→</i><span class="path-node">KRAS</span><i>→</i><span class="path-node">TP53</span></div><h4 id="pathwayResultTitle">Conventional adenoma–carcinoma sequence</h4><p id="pathwayResult">APC loss is an early event in the conventional chromosomal-instability pathway. Add further alterations to explore the simplified sequence.</p><div class="pathway-caveat">These pathways are simplified teaching frameworks; not every tumour follows the same sequence.</div></div>
+  </div>
+</div>
+<div class="biomarker reveal"><div class="eyebrow kicker" style="margin-bottom:12px">Precision medicine / key biomarkers</div><div style="overflow-x:auto"><table class="bio-table"><thead><tr><th>Biomarker</th><th>Diagnostic approach</th><th>Clinical implication</th></tr></thead><tbody><tr><td>MMR / MSI</td><td>IHC for MLH1, MSH2, MSH6, PMS2; PCR or validated NGS</td><td>Identifies dMMR/MSI-high tumours that may respond to immune-checkpoint inhibition.</td></tr><tr><td>Extended RAS</td><td>KRAS / NRAS tissue or liquid NGS / PCR</td><td>Activating mutations predict primary resistance to anti-EGFR antibodies.</td></tr><tr><td>BRAF V600E</td><td>NGS, PCR or IHC</td><td>Can direct BRAF-targeted combinations such as encorafenib with cetuximab.</td></tr><tr><td>HER2</td><td>IHC with ISH confirmation where indicated, or NGS</td><td>HER2 amplification can identify candidates for HER2-directed combinations.</td></tr><tr><td>Rare fusions</td><td>RNA-based NGS / comprehensive DNA NGS</td><td>NTRK and RET fusions can identify rare actionable targets.</td></tr><tr><td>DPYD / UGT1A1</td><td>Pharmacogenomic testing</td><td>Can help guide fluoropyrimidine and irinotecan safety and dosing.</td></tr></tbody></table></div></div></div></section>
+<section class="section light" id="treatment"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">08 / Treatment</div><h2 class="serif">Treat the disease.<br>Target the biology.</h2></div><p>Management depends on stage, tumour site, resectability, patient factors and molecular profile. The treatment approach has expanded from surgery and cytotoxic chemotherapy to biomarker-guided targeted therapy and immunotherapy.</p></div><div class="treatment-tabs reveal" role="tablist"><button class="treat-tab active" data-treat="chemo">Chemotherapy</button><button class="treat-tab" data-treat="targeted">Targeted therapy</button><button class="treat-tab" data-treat="immune">Immunotherapy</button><button class="treat-tab" data-treat="stage">Stage-based approach</button></div><div class="treat-panel reveal" id="treatPanel"><div><div class="eyebrow kicker">Cytotoxic treatment</div><h3>Conventional chemotherapy</h3><p>Disrupts DNA replication and cell division in rapidly proliferating cells. It remains a major treatment backbone, including adjuvant treatment in selected stage II–III disease and systemic treatment in advanced disease.</p></div><div class="treat-list"><div class="treat-item"><b>FOLFOX</b>Folinic acid, fluorouracil and oxaliplatin.</div><div class="treat-item"><b>CAPOX</b>Capecitabine and oxaliplatin.</div><div class="treat-item"><b>FOLFIRI</b>Folinic acid, fluorouracil and irinotecan.</div><div class="treat-item"><b>Common toxicities</b>Myelosuppression, mucositis, diarrhoea, nausea and peripheral neuropathy.</div></div></div><div class="divider"></div><div class="eyebrow kicker">Principles of management</div><div class="clinical-grid" style="margin-top:15px"><article class="clinical-card"><h3>Stage I</h3><p>Surgical resection is usually sufficient; selected very early lesions may be removed endoscopically.</p></article><article class="clinical-card"><h3>Stage II–III</h3><p>Resection is central. Adjuvant chemotherapy is considered according to stage and risk features; FOLFOX or CAPOX are common regimens.</p></article><article class="clinical-card"><h3>Stage IV</h3><p>Systemic therapy is central. Selected patients with resectable liver or lung metastases may be considered for metastasectomy.</p></article></div></div></section>
+<section class="section resistance dark" id="future"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">09 / Resistance & future</div><h2 class="serif">The next challenge<br>is resistance.</h2></div><p>Tumours can adapt to treatment through changes in drug transport, metabolism, targets, signalling and cell-death pathways. Resistance may be primary or acquired and can involve both tumour cells and their microenvironment.</p></div><div class="res-grid reveal"><article class="res-card"><h3>Drug efflux & transport</h3><p>Membrane transporters can pump drugs out of tumour cells, lowering intracellular drug concentrations.</p></article><article class="res-card"><h3>Altered signalling</h3><p>Changes in drug targets, alternative receptors and downstream oncogenic pathways can reduce treatment sensitivity.</p></article><article class="res-card"><h3>Cell survival</h3><p>Altered apoptosis, autophagy, DNA repair and resistant cancer stem-cell populations can contribute to persistence and recurrence.</p></article></div><div class="future reveal"><div><div class="eyebrow">Emerging direction</div><h3>Nanotechnology & smarter delivery</h3></div><p>Nanoparticle-based approaches are being investigated to improve drug solubility, stability and targeted delivery, potentially reducing exposure of healthy tissue. Examples discussed in the research include 5-FU-loaded iron oxide nanoparticles, PLGA systems, dendrimers and mesoporous silica. These approaches remain developmental; manufacturing, clearance, safety and regulatory translation are important challenges.</p></div></div></section>
+<section class="section references" id="references"><div class="shell"><div class="section-head reveal"><div><div class="eyebrow kicker">10 / Further reading</div><h2 class="serif">References &<br>scientific literature.</h2></div><p>Selected primary research, classification standards, clinical guidelines and reviews relevant to colorectal adenocarcinoma. Links open the publisher, journal or official guideline resource.</p></div><div class="ref-list reveal">
+<a class="ref" href="https://doi.org/10.1038/nature11252" target="_blank" rel="noopener"><span class="ref-num">01</span><span><strong>Comprehensive molecular characterization of human colon and rectal cancer</strong><small>The Cancer Genome Atlas Network · Nature · 2012</small></span></a>
+<a class="ref" href="https://doi.org/10.1038/nm.3967" target="_blank" rel="noopener"><span class="ref-num">02</span><span><strong>The consensus molecular subtypes of colorectal cancer</strong><small>Guinney et al. · Nature Medicine · 2015</small></span></a>
+<a class="ref" href="https://doi.org/10.1007/s00428-024-03746-3" target="_blank" rel="noopener"><span class="ref-num">03</span><span><strong>Molecular pathological classification of colorectal cancer — an update</strong><small>Dunne & Arends · Virchows Archiv · 2024</small></span></a>
+<a class="ref" href="https://doi.org/10.1016/j.ccell.2017.12.004" target="_blank" rel="noopener"><span class="ref-num">04</span><span><strong>Clinical sequencing defines the genomic landscape of metastatic colorectal cancer</strong><small>Yaeger et al. · Cancer Cell · 2018</small></span></a>
+<a class="ref" href="https://doi.org/10.1016/0092-8674(90)90186-I" target="_blank" rel="noopener"><span class="ref-num">05</span><span><strong>A genetic model for colorectal tumorigenesis</strong><small>Fearon & Vogelstein · Cell · 1990</small></span></a>
+<a class="ref" href="https://doi.org/10.3390/cancers16081530" target="_blank" rel="noopener"><span class="ref-num">06</span><span><strong>Colorectal Cancer: Epidemiology, Risk Factors, and Prevention</strong><small>Roshandel, Ghasemi-Kebria & Malekzadeh · Cancers · 2024</small></span></a>
+<a class="ref" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12333102/" target="_blank" rel="noopener"><span class="ref-num">07</span><span><strong>Epidemiologic and clinical profiles of colorectal cancer in Southern Egypt</strong><small>Southern Egypt cohort study · 2018–2022 patient data</small></span></a>
+<a class="ref" href="https://doi.org/10.1053/j.gastro.2019.08.059" target="_blank" rel="noopener"><span class="ref-num">08</span><span><strong>Pathways of colorectal carcinogenesis</strong><small>Nguyen, Goel & Chung · Gastroenterology · 2020</small></span></a>
+<a class="ref" href="https://doi.org/10.1038/s41379-017-0006-1" target="_blank" rel="noopener"><span class="ref-num">09</span><span><strong>Recommendations for reporting tumour budding in colorectal cancer</strong><small>International Tumour Budding Consensus Conference · Modern Pathology · 2017</small></span></a>
+<a class="ref" href="https://www.iarc.who.int/" target="_blank" rel="noopener"><span class="ref-num">10</span><span><strong>WHO Classification of Tumours: Digestive System Tumours, 5th edition</strong><small>International Agency for Research on Cancer · 2019</small></span></a>
+<a class="ref" href="https://www.nccn.org/guidelines/category_1" target="_blank" rel="noopener"><span class="ref-num">11</span><span><strong>NCCN Clinical Practice Guidelines in Oncology</strong><small>Colon and Rectal Cancer guideline resources</small></span></a>
+<a class="ref" href="https://www.esmo.org/guidelines/gastrointestinal-cancers/colorectal-cancer" target="_blank" rel="noopener"><span class="ref-num">12</span><span><strong>ESMO Clinical Practice Guidelines: Colorectal Cancer</strong><small>European Society for Medical Oncology</small></span></a>
+<a class="ref" href="https://doi.org/10.1016/j.annonc.2026.03.005" target="_blank" rel="noopener"><span class="ref-num">13</span><span><strong>Metastatic colorectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up</strong><small>Cremolini et al. · Annals of Oncology · 2026</small></span></a>
+<a class="ref" href="https://doi.org/10.1016/j.pharmthera.2019.107447" target="_blank" rel="noopener"><span class="ref-num">14</span><span><strong>5-fluorouracil and other fluoropyrimidines in colorectal cancer: Past, present and future</strong><small>Vodenkova et al. · Pharmacology & Therapeutics · 2020</small></span></a>
+<a class="ref" href="https://doi.org/10.1177/1758834015614530" target="_blank" rel="noopener"><span class="ref-num">15</span><span><strong>Pharmacologic resistance in colorectal cancer: a review</strong><small>Hammond, Swaika & Mody · Therapeutic Advances in Medical Oncology · 2016</small></span></a>
+<a class="ref" href="https://doi.org/10.1016/j.cell.2014.11.009" target="_blank" rel="noopener"><span class="ref-num">16</span><span><strong>Colorectal cancer stem cells: from the crypt to the clinic</strong><small>Zeuner et al. · Cell Stem Cell · 2014</small></span></a>
+</div><p class="muted" style="font-size:.72rem;margin-top:22px">Educational resource. Treatment decisions and screening recommendations should follow current local guidance and specialist assessment. Guideline recommendations and drug approvals can change over time.</p></div></section>
+</main><footer class="footer"><div class="shell footer-row"><div><div class="eyebrow" style="color:#bda681">Clinical Atlas / Colorectal Oncology</div><h2 class="serif">Understanding the disease,<br>from cell to clinic.</h2><p>An educational overview of colorectal adenocarcinoma, its pathological and molecular basis, clinical assessment and evolving therapeutic landscape.</p><div class="footer-credit"><span>Presented by</span><strong>Subgroup C3</strong><br>Year 3 Medical Students · Badya University</div></div><div class="footer-mark">CA.</div></div></footer>
+
+<script>
+const pathContent={
+conventional:{eyebrow:'Chromosomal instability · CIN',title:'The conventional sequence',body:'Often begins with APC inactivation, disrupting regulation of β-catenin and activating WNT signalling. Further alterations promote adenoma growth, dysplasia and eventual invasion.',nodes:['APC loss','KRAS activation','18q / SMAD loss','TP53 loss','Carcinoma'],note:'Teaching model: the order is a simplified framework, not an obligatory sequence in every tumour.'},
+serrated:{eyebrow:'Serrated precursor lesions · CIMP',title:'The serrated pathway',body:'This route commonly begins in a sessile serrated lesion and is associated with BRAF activation and CpG island methylator phenotype. MLH1 promoter hypermethylation can silence mismatch repair in a subset, producing MSI-high carcinoma.',nodes:['BRAF activation','Serrated lesion','CIMP / methylation','MLH1 silencing*','Carcinoma'],note:'*MLH1 silencing and MSI-high status occur in a subset; not all serrated-pathway cancers become MSI-high.'},
+msi:{eyebrow:'Mismatch-repair deficiency',title:'The MSI pathway',body:'The mismatch-repair system corrects errors introduced during DNA replication. Loss of MLH1, PMS2, MSH2 or MSH6 function allows insertion/deletion errors to accumulate in microsatellites, increasing mutation burden.',nodes:['MMR loss','Replication errors','Microsatellite instability','Mutation accumulation','Carcinoma'],note:'MMR deficiency may be inherited, as in Lynch syndrome, or acquired, commonly through MLH1 promoter hypermethylation.'}
+};
+document.querySelectorAll('.path-tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.path-tab').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});btn.classList.add('active');btn.setAttribute('aria-selected','true');const d=pathContent[btn.dataset.path];document.getElementById('pathDetail').innerHTML=`<div class="eyebrow kicker">${d.eyebrow}</div><h3 class="serif">${d.title}</h3><p>${d.body}</p><div class="sequence">${d.nodes.map((n,i)=>`${i?'<span class="arrow">→</span>':''}<span class="node" style="--i:${i}">${n}</span>`).join('')}</div><div class="path-note">${d.note}</div>`}));
+const stageInfo=['Stage I: the tumour has invaded into the bowel wall but there is no regional lymph-node involvement or distant metastasis.','Stage II: the tumour extends through the bowel wall or into adjacent structures, without regional lymph-node metastasis.','Stage III: regional lymph nodes are involved, with no distant metastasis.','Stage IV: distant metastatic disease is present.'];document.querySelectorAll('.stage').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.stage').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById('stageInfo').textContent=stageInfo[+btn.dataset.stage]}));
+const treatContent={chemo:{eyebrow:'Cytotoxic treatment',title:'Conventional chemotherapy',body:'Disrupts DNA replication and cell division in rapidly proliferating cells. It remains a major treatment backbone, including adjuvant treatment in selected stage II–III disease and systemic treatment in advanced disease.',items:[['FOLFOX','Folinic acid, fluorouracil and oxaliplatin.'],['CAPOX','Capecitabine and oxaliplatin.'],['FOLFIRI','Folinic acid, fluorouracil and irinotecan.'],['Common toxicities','Myelosuppression, mucositis, diarrhoea, nausea and peripheral neuropathy.']]},targeted:{eyebrow:'Biomarker-directed treatment',title:'Targeted therapy',body:'Selectively blocks oncogenic signalling pathways or tumour angiogenesis. Treatment selection depends on the molecular profile, tumour sidedness and clinical setting.',items:[['Anti-EGFR','Cetuximab or panitumumab for eligible RAS/BRAF wild-type tumours.'],['Anti-VEGF','Bevacizumab, aflibercept or ramucirumab block VEGF signalling.'],['BRAF V600E','Encorafenib-based combinations for eligible BRAF V600E disease.'],['HER2 / KRAS G12C','Targeted combinations may be options for selected molecular subgroups.']]},immune:{eyebrow:'Immune checkpoint inhibition',title:'Immunotherapy',body:'Checkpoint inhibitors release inhibitory signals on T cells, restoring antitumour immune activity. The clearest established biomarker group in colorectal cancer is MSI-high / dMMR.',items:[['PD-1 inhibitors','Pembrolizumab, nivolumab and dostarlimab.'],['CTLA-4 inhibitor','Ipilimumab, used in combination strategies.'],['Biomarker','MSI-high / dMMR status is central to selection.'],['Immune toxicities','Colitis, hepatitis, pneumonitis and endocrinopathies.']]},stage:{eyebrow:'Stage- and site-directed care',title:'A coordinated treatment plan',body:'Treatment is individualized by stage, site, resectability, molecular profile and patient factors. Rectal cancer may require preoperative systemic therapy and/or radiotherapy.',items:[['Stage I','Surgery is usually sufficient; selected early lesions may be endoscopically removed.'],['Stage II','Surgery; consider adjuvant chemotherapy for high-risk features.'],['Stage III','Surgery followed by adjuvant CAPOX or FOLFOX in appropriate patients.'],['Stage IV','Systemic therapy; selected metastases may be resected.']]}};
+document.querySelectorAll('.treat-tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.treat-tab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const d=treatContent[btn.dataset.treat];document.getElementById('treatPanel').innerHTML=`<div><div class="eyebrow kicker">${d.eyebrow}</div><h3>${d.title}</h3><p>${d.body}</p></div><div class="treat-list">${d.items.map(x=>`<div class="treat-item"><b>${x[0]}</b>${x[1]}</div>`).join('')}</div>`}));
+const menu=document.getElementById('menuBtn'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+
+// Scroll progress and gentle pointer parallax
+const progressBar=document.getElementById('scrollProgress');
+const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progressBar.style.width=(max>0?scrollY/max*100:0)+'%'};
+addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+
+// Locally generated WebGL anatomy: smooth meshes, perspective, specular lighting and orbit controls.
+(function initTrue3D(){
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const VSH=`attribute vec3 p;attribute vec3 n;uniform mat4 mvp;uniform mat4 model;varying vec3 N;varying vec3 P;void main(){vec4 w=model*vec4(p,1.);P=w.xyz;N=normalize(mat3(model)*n);gl_Position=mvp*vec4(p,1.);}`;
+ const FSH=`precision highp float;uniform vec3 color;varying vec3 N;varying vec3 P;void main(){vec3 nn=normalize(N);vec3 l1=normalize(vec3(-.55,.82,1.));vec3 l2=normalize(vec3(.75,.15,.65));float diffuse=max(dot(nn,l1),0.)*.78+max(dot(nn,l2),0.)*.18;vec3 v=normalize(vec3(0.,0.,5.2)-P);vec3 h=normalize(l1+v);float spec=pow(max(dot(nn,h),0.),34.)*.28;float rim=pow(1.-max(dot(nn,v),0.),2.);vec3 base=color*(.43+diffuse*.76);base+=vec3(1.,.78,.55)*spec; base+=vec3(.28,.17,.10)*rim*.20;gl_FragColor=vec4(base,1.);}`;
+ const V=(x,y,z)=>[x,y,z];
+ // Smooth vertex normals are averaged across adjacent triangles rather than faceted per face.
+ function addMesh(arr,verts,faces,color){let sums=verts.map(()=>[0,0,0]);for(const f of faces){let a=verts[f[0]],b=verts[f[1]],c=verts[f[2]],u=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],v=[c[0]-a[0],c[1]-a[1],c[2]-a[2]],n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];for(let i of f){sums[i][0]+=n[0];sums[i][1]+=n[1];sums[i][2]+=n[2];}}let pos=[],nor=[];for(const f of faces)for(let i of f){pos.push(...verts[i]);let n=sums[i],l=Math.hypot(...n)||1;nor.push(n[0]/l,n[1]/l,n[2]/l);}arr.push({pos:new Float32Array(pos),nor:new Float32Array(nor),count:pos.length/3,color});}
+ function tube(arr,pts,r,color,sides=24,bulge=0){let verts=[],faces=[];for(let i=0;i<pts.length;i++){let prev=pts[Math.max(0,i-1)],next=pts[Math.min(pts.length-1,i+1)],t=[next[0]-prev[0],next[1]-prev[1],next[2]-prev[2]],tl=Math.hypot(...t)||1;t=t.map(x=>x/tl);let ref=Math.abs(t[1])<.9?[0,1,0]:[1,0,0],u=[t[1]*ref[2]-t[2]*ref[1],t[2]*ref[0]-t[0]*ref[2],t[0]*ref[1]-t[1]*ref[0]],ul=Math.hypot(...u)||1;u=u.map(x=>x/ul);let v=[t[1]*u[2]-t[2]*u[1],t[2]*u[0]-t[0]*u[2],t[0]*u[1]-t[1]*u[0]];let wave=1+bulge*(.5+.5*Math.cos(i/Math.max(1,pts.length-1)*Math.PI*2*7));for(let j=0;j<sides;j++){let a=j/sides*Math.PI*2,rr=(typeof r==='function'?r(i,j):r)*wave;verts.push([pts[i][0]+rr*(u[0]*Math.cos(a)+v[0]*Math.sin(a)),pts[i][1]+rr*(u[1]*Math.cos(a)+v[1]*Math.sin(a)),pts[i][2]+rr*(u[2]*Math.cos(a)+v[2]*Math.sin(a))]);}}
+ for(let i=0;i<pts.length-1;i++)for(let j=0;j<sides;j++){let a=i*sides+j,b=i*sides+(j+1)%sides,c=(i+1)*sides+(j+1)%sides,d=(i+1)*sides+j;faces.push([a,b,c],[a,c,d]);}addMesh(arr,verts,faces,color);}
+ function sphere(arr,c,r,color,lat=20,lon=28){let v=[],f=[];for(let i=0;i<=lat;i++){let th=i/lat*Math.PI;for(let j=0;j<=lon;j++){let ph=j/lon*2*Math.PI;v.push([c[0]+r[0]*Math.sin(th)*Math.cos(ph),c[1]+r[1]*Math.cos(th),c[2]+r[2]*Math.sin(th)*Math.sin(ph)]);}}for(let i=0;i<lat;i++)for(let j=0;j<lon;j++){let a=i*(lon+1)+j,b=a+1,d=(i+1)*(lon+1)+j,c2=d+1;f.push([a,d,b],[b,d,c2]);}addMesh(arr,v,f,color);}
+ function cube(arr,c,size,color){let [x,y,z]=c,[a,b,d]=size.map(v=>v/2),v=[[x-a,y-b,z-d],[x+a,y-b,z-d],[x+a,y+b,z-d],[x-a,y+b,z-d],[x-a,y-b,z+d],[x+a,y-b,z+d],[x+a,y+b,z+d],[x-a,y+b,z+d]],f=[[0,1,2],[0,2,3],[4,6,5],[4,7,6],[0,4,5],[0,5,1],[3,2,6],[3,6,7],[1,5,6],[1,6,2],[0,3,7],[0,7,4]];addMesh(arr,v,f,color);}
+ function pathSmooth(points,steps=8){let out=[];for(let i=0;i<points.length-1;i++){let p0=points[Math.max(0,i-1)],p1=points[i],p2=points[i+1],p3=points[Math.min(points.length-1,i+2)];for(let j=0;j<steps;j++){let t=j/steps,t2=t*t,t3=t2*t;out.push([0,1,2].map(k=>.5*((2*p1[k])+(-p0[k]+p2[k])*t+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*t2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*t3)));}}out.push(points.at(-1));return out;}
+ function colonMeshes(){let a=[];let pts=pathSmooth([V(-1.8,-1.48,0),V(-2.12,-.75,0),V(-2.08,.25,0),V(-1.82,1.15,0),V(-1.12,1.66,0),V(-.1,1.78,0),V(.95,1.66,0),V(1.72,1.15,0),V(2.02,.25,0),V(1.96,-.68,0),V(1.55,-1.32,0),V(.92,-1.5,0)]);tube(a,pts,.275,[.73,.34,.22],32,.15);let rect=pathSmooth([V(.92,-1.48,.02),V(.62,-1.78,.02),V(.42,-2.08,.02),V(.4,-2.25,.02)]);tube(a,rect,i=>.205,[.78,.43,.29],28,.08);
+ // Three subtle longitudinal muscle bands give the bowel its characteristic sculpted surface.
+ for(let off of [-.115,0,.115]){let band=pts.map((p,i)=>[p[0],p[1],p[2]+off]);tube(a,band,.035,[.88,.53,.36],10,.08);}
+ // Appendices epiploicae: small, soft fatty tags along the outer colon.
+ for(let i=5;i<pts.length-8;i+=13){let q=pts[i];sphere(a,[q[0]+.12,q[1]-.08,.22],[.105,.16,.09],[.88,.66,.39],12,16);}
+ return a;}
+ function tissueMeshes(stage){let a=[];
+ // Layered bowel wall, represented as soft-edged volumetric tissue slabs.
+ sphere(a,[0,-.79,0],[2.18,.31,1.16],[.43,.22,.17],18,36);sphere(a,[0,-.49,0],[2.18,.19,1.16],[.67,.38,.29],18,36);sphere(a,[0,-.31,0],[2.18,.12,1.16],[.83,.59,.43],18,36);sphere(a,[0,-.18,0],[2.18,.09,1.16],[.92,.72,.55],18,36);
+ // Mucosal crypts: pale epithelial cylinders around darker central lumina.
+ for(let i=-5;i<=5;i++){let x=i*.34,z=.06+Math.sin(i*1.4)*.035;let depth=stage===2&&Math.abs(i)<2?-.28:.28;let h=stage===0?.38:(stage===1?.34:.3);let pts=pathSmooth([V(x,-.14,z),V(x-.015,.02,z),V(x+.012,h*.45,z),V(x,h,z)]);tube(a,pts,.105,[.91,.68,.48],18,.04);tube(a,pts,.047,[.34,.15,.13],14,.02);sphere(a,[x,h,z],[.12,.08,.12],[.65,.30,.23],12,16);}
+ if(stage>=1){ // Dysplastic adenoma: irregular raised mucosal mound with crowded glands.
+ sphere(a,[0,.38,.12],[.79,.42,.62],[.70,.29,.22],24,36);sphere(a,[-.12,.58,.15],[.53,.28,.48],[.83,.43,.31],20,30);
+ for(let i=0;i<13;i++){let ang=i*Math.PI*2/13,rad=.35+(i%3)*.055,x=Math.cos(ang)*rad,z=.15+Math.sin(ang)*rad;let p=pathSmooth([V(x,-.08,z),V(x*.9,.22,z*.9),V(x*1.04,.48,z*1.04),V(x*1.1,.66,z*1.1)]);tube(a,p,.075,[.92,.63,.44],14,.06);tube(a,p,.031,[.32,.13,.12],12,.02);}}
+ if(stage>=2){ // Irregular infiltrating glands cross the muscularis mucosae into submucosa.
+ for(let i=0;i<7;i++){let x=-.62+i*.2,z=.12+Math.sin(i*1.8)*.28,lean=Math.sin(i*2.1)*.13;let p=pathSmooth([V(x,.18,z),V(x+lean,-.18,z+.04),V(x-lean*.7,-.48,z+.08),V(x+lean,-.78,z+.12),V(x+lean*.4,-1.02,z+.16)]);tube(a,p,.085+(i%3)*.012,[.66,.20,.17],18,.12);sphere(a,p[3],[.13,.15,.13],[.78,.34,.26],12,18);}
+ for(let i=0;i<8;i++){let x=-.78+(i%4)*.47,y=-.76-Math.floor(i/4)*.2,z=.48+(i%3)*.1;sphere(a,[x,y,z],[.055,.075,.055],[.91,.57,.38],10,14);}}
+ return a;}
+ function matMul(a,b){let o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)o[c*4+r]=a[r]*b[c*4]+a[4+r]*b[c*4+1]+a[8+r]*b[c*4+2]+a[12+r]*b[c*4+3];return o;}
+ function perspective(f,asp,n,fa){let t=1/Math.tan(f/2);return new Float32Array([t/asp,0,0,0,0,t,0,0,0,0,(fa+n)/(n-fa),-1,0,0,2*fa*n/(n-fa),0]);}
+ function rotX(a){let c=Math.cos(a),s=Math.sin(a);return new Float32Array([1,0,0,0,0,c,s,0,0,-s,c,0,0,0,0,1]);}function rotY(a){let c=Math.cos(a),s=Math.sin(a);return new Float32Array([c,0,-s,0,0,1,0,0,s,0,c,0,0,0,0,1]);}function translate(z){return new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,z,1]);}
+ function makeViewer(canvas,build,background){if(!canvas)return null;let gl=canvas.getContext('webgl',{antialias:true,alpha:true,powerPreference:'high-performance'});if(!gl){canvas.insertAdjacentHTML('afterend','<p class="muted">WebGL is unavailable in this browser.</p>');return null;}let vs=gl.createShader(gl.VERTEX_SHADER);gl.shaderSource(vs,VSH);gl.compileShader(vs);let fs=gl.createShader(gl.FRAGMENT_SHADER);gl.shaderSource(fs,FSH);gl.compileShader(fs);let prog=gl.createProgram();gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(prog));return null;}gl.useProgram(prog);let loc={p:gl.getAttribLocation(prog,'p'),n:gl.getAttribLocation(prog,'n'),mvp:gl.getUniformLocation(prog,'mvp'),model:gl.getUniformLocation(prog,'model'),color:gl.getUniformLocation(prog,'color')};gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE);gl.clearColor(background[0],background[1],background[2],0);let buffers=[];function setMeshes(m){buffers.forEach(b=>{gl.deleteBuffer(b.pb);gl.deleteBuffer(b.nb);});buffers=m.map(o=>{let pb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,pb);gl.bufferData(gl.ARRAY_BUFFER,o.pos,gl.STATIC_DRAW);let nb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,nb);gl.bufferData(gl.ARRAY_BUFFER,o.nor,gl.STATIC_DRAW);return {pb,nb,count:o.count,color:o.color};});}
+ let rx=-.2,ry=.55,down=false,lx=0,ly=0,vx=0,vy=0,zoom=1;function resize(){let r=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.floor(r.width*d)),h=Math.max(1,Math.floor(r.height*d));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h);}}canvas.addEventListener('pointerdown',e=>{down=true;lx=e.clientX;ly=e.clientY;canvas.setPointerCapture(e.pointerId);canvas.style.cursor='grabbing'});canvas.addEventListener('pointermove',e=>{if(!down)return;let dx=e.clientX-lx,dy=e.clientY-ly;ry+=dx*.008;rx=Math.max(-1.15,Math.min(1.15,rx+dy*.008));vx=dx*.0008;vy=dy*.0008;lx=e.clientX;ly=e.clientY;});function release(){down=false;canvas.style.cursor='grab'}canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.72,Math.min(1.5,zoom-e.deltaY*.0006));},{passive:false});
+ let alive=true;function draw(){if(!alive)return;resize();if(!down&&!reduce){ry+=vx;rx+=vy;vx*=.96;vy*=.96;}gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);let model=matMul(rotY(ry),rotX(rx)),view=translate(-5.35/zoom),proj=perspective(.68,canvas.width/canvas.height,.1,100),mvp=matMul(proj,matMul(view,model));gl.uniformMatrix4fv(loc.model,false,model);gl.uniformMatrix4fv(loc.mvp,false,mvp);for(let b of buffers){gl.bindBuffer(gl.ARRAY_BUFFER,b.pb);gl.enableVertexAttribArray(loc.p);gl.vertexAttribPointer(loc.p,3,gl.FLOAT,false,0,0);gl.bindBuffer(gl.ARRAY_BUFFER,b.nb);gl.enableVertexAttribArray(loc.n);gl.vertexAttribPointer(loc.n,3,gl.FLOAT,false,0,0);gl.uniform3fv(loc.color,b.color);gl.drawArrays(gl.TRIANGLES,0,b.count);}requestAnimationFrame(draw);}setMeshes(build());draw();return {setMeshes,stop(){alive=false;}};}
+ // The hero colon now uses the supplied GLB model-viewer; the tissue progression remains on the custom WebGL renderer.
+ let stage=0;const tissue=makeViewer(document.getElementById('tissueCanvas'),()=>tissueMeshes(stage),[.12,.14,.13]);
+ const stages=[{title:'An organized lining.',lead:'Normal colonic mucosa is arranged into regularly spaced tubular crypts, lined by glandular epithelium.',info:'The epithelial architecture remains organized, with crypts extending toward the muscularis mucosae.',label:'01 / Normal mucosa'},{title:'A growing adenoma.',lead:'A precursor lesion expands as epithelial cells acquire growth advantages and glandular architecture becomes crowded and irregular.',info:'The model shows an expanding dysplastic focus. Progression is associated with accumulated molecular alterations; not every adenoma progresses.',label:'02 / Adenomatous lesion'},{title:'Invasion beyond the mucosa.',lead:'Invasive adenocarcinoma is defined by neoplastic glands crossing the muscularis mucosae and entering the submucosa.',info:'Submucosal invasion (at least pT1) provides access to lymphatic channels and the potential for regional nodal spread.',label:'03 / Invasive carcinoma'}];
+ function setStage(n){stage=n;if(tissue)tissue.setMeshes(tissueMeshes(n));document.getElementById('growthTitle').textContent=stages[n].title;document.getElementById('growthLead').textContent=stages[n].lead;document.getElementById('growthInfo').textContent=stages[n].info;document.getElementById('modelStageLabel').textContent=stages[n].label;document.querySelectorAll('.growth-btn').forEach(b=>{let on=Number(b.dataset.growth)===n;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});}
+ document.querySelectorAll('.growth-btn').forEach(b=>b.addEventListener('click',()=>setStage(Number(b.dataset.growth))));setStage(0);
+})();
+</script>
+
+<script>
+(() => {
+  const model = document.querySelector('.real-colon-model');
+  const status = document.getElementById('colonModelStatus');
+  if (!model || !status) return;
+  model.addEventListener('load', () => { status.textContent = 'Model loaded'; status.style.display = 'none'; });
+  model.addEventListener('error', () => {
+    status.style.display = 'block';
+    status.textContent = 'Could not load the model. Open this website using START WEBSITE.bat, not by double-clicking index.html.';
+    console.error('Colon GLB failed to load:', model.src);
+  });
+})();
+</script>
+
+<div class="slide-lightbox" id="slideLightbox" aria-hidden="true"><button type="button" id="closeLightbox" aria-label="Close">×</button><img id="lightboxImage" alt="Enlarged histopathology slide"></div>
+
+<script>
+/* Interactive exhibition modules */
+(() => {
+  const $=(q,root=document)=>root.querySelector(q);
+  const $$=(q,root=document)=>[...root.querySelectorAll(q)];
+
+  // Anatomical region explorer: adjusts the real model's camera and the teaching note.
+  const regions={
+    caecum:{text:"The caecum receives contents from the terminal ileum and marks the beginning of the large intestine.",orbit:"-48deg 76deg 105%"},
+    ascending:{text:"The ascending colon travels up the right side of the abdomen toward the hepatic flexure.",orbit:"-25deg 68deg 105%"},
+    transverse:{text:"The transverse colon crosses the upper abdomen from the hepatic flexure to the splenic flexure.",orbit:"0deg 60deg 105%"},
+    descending:{text:"The descending colon travels down the left side of the abdomen.",orbit:"25deg 68deg 105%"},
+    sigmoid:{text:"The sigmoid colon is an S-shaped segment connecting the descending colon to the rectum.",orbit:"48deg 76deg 105%"},
+    rectum:{text:"The rectum is the terminal segment of the large intestine and continues into the anal canal.",orbit:"90deg 82deg 105%"}
+  };
+  $$('.region-chip').forEach(btn=>btn.addEventListener('click',()=>{
+    $$('.region-chip').forEach(b=>b.classList.toggle('active',b===btn));
+    const r=regions[btn.dataset.region],model=$('.real-colon-model');
+    $('#colonRegionInfo').textContent=r.text;
+    if(model) model.cameraOrbit=r.orbit;
+  }));
+
+  // Digital microscope: real supplied gallery images, pan and zoom.
+  const slideData=[
+    {src:"https://wwwn.cdc.gov/phil/PHIL_Images/868/868_lores.jpg",title:"Invasive adenocarcinoma",desc:"H&E photomicrograph of colonic adenocarcinoma. Examine the irregular malignant glandular structures and infiltrative architecture."},
+    {src:"https://commons.wikimedia.org/wiki/Special:FilePath/Colon_adenocarcinoma_-_biopsy,_intermed._mag.1.jpg",title:"Angulated glands & desmoplasia",desc:"Biopsy image showing angulated malignant glands and small cell clusters in desmoplastic stroma."}
+  ];
+  let slideIndex=0,zoom=1,panX=0,panY=0,drag=null;
+  const slideImg=$('#slideImage'),stage=$('#slideStage');
+  function renderSlide(){const d=slideData[slideIndex];slideImg.src=d.src;slideImg.alt=d.title;$('#slideTitle').textContent=d.title;$('#slideDescription').textContent=d.desc;zoom=1;panX=0;panY=0;renderZoom();$$('.slide-choice').forEach((b,i)=>b.classList.toggle('active',i===slideIndex));}
+  function renderZoom(){slideImg.style.transform=`translate(${panX}px,${panY}px) scale(${zoom})`;$('#zoomReadout').textContent=Math.round(zoom*100)+'%';}
+  $$('.slide-choice').forEach(b=>b.addEventListener('click',()=>{slideIndex=+b.dataset.slide;renderSlide();}));
+  $('#zoomIn')?.addEventListener('click',()=>{zoom=Math.min(4,zoom+.25);renderZoom();});
+  $('#zoomOut')?.addEventListener('click',()=>{zoom=Math.max(1,zoom-.25);if(zoom===1)panX=panY=0;renderZoom();});
+  $('#resetSlide')?.addEventListener('click',()=>{zoom=1;panX=panY=0;renderZoom();});
+  stage?.addEventListener('pointerdown',e=>{drag={x:e.clientX-panX,y:e.clientY-panY};stage.setPointerCapture(e.pointerId);});
+  stage?.addEventListener('pointermove',e=>{if(!drag)return;panX=e.clientX-drag.x;panY=e.clientY-drag.y;renderZoom();});
+  ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>stage?.addEventListener(ev,()=>drag=null));
+  // Click the slide for a large lightbox view.
+  stage?.addEventListener('dblclick',()=>{$('#lightboxImage').src=slideImg.src;$('#slideLightbox').classList.add('open');$('#slideLightbox').setAttribute('aria-hidden','false');});
+  $('#closeLightbox')?.addEventListener('click',()=>{$('#slideLightbox').classList.remove('open');$('#slideLightbox').setAttribute('aria-hidden','true');});
+  $('#slideLightbox')?.addEventListener('click',e=>{if(e.target.id==='slideLightbox')$('#closeLightbox').click();});
+  renderSlide();
+
+  // Animated tissue progression reuses the existing 3D stage controls.
+  let playTimer=null;
+  $('#tissuePlay')?.addEventListener('click',()=>{
+    const btn=$('#tissuePlay');
+    if(playTimer){clearInterval(playTimer);playTimer=null;btn.textContent='▶ Play progression';return;}
+    btn.textContent='Ⅱ Pause progression';
+    let current=0;
+    const growth=$$('.growth-btn');
+    const advance=()=>{growth[current%3]?.click();current++;};
+    advance();playTimer=setInterval(advance,2600);
+  });
+  $$('.growth-btn').forEach(btn=>btn.addEventListener('click',e=>{if(e.isTrusted&&playTimer){clearInterval(playTimer);playTimer=null;$('#tissuePlay').textContent='▶ Play progression';}}));
+
+  // Molecular route builder. This is a simplified educational model, not a patient-specific predictor.
+  const mutationNames={apc:'APC',kras:'KRAS',tp53:'TP53',mmr:'dMMR',braf:'BRAF'};
+  function updatePathway(){
+    const on=Object.fromEntries($$('[data-mutation]').map(x=>[x.dataset.mutation,x.checked]));
+    let title='No pathway alterations selected',body='Select a molecular event to explore its role in colorectal carcinogenesis.',nodes=[];
+    if(on.apc||on.kras||on.tp53){nodes=['APC','KRAS','TP53'].filter((n,i)=>on[['apc','kras','tp53'][i]]);title='Conventional chromosomal-instability route';body='The conventional adenoma–carcinoma sequence is commonly taught as early APC pathway disruption, followed by additional growth-signalling and tumour-suppressor alterations. The order and combination vary between tumours.';}
+    if(on.mmr){nodes.push('dMMR / MSI-H');title='Mismatch-repair deficient route';body='Defective mismatch repair allows replication errors to accumulate in microsatellite regions. dMMR may be associated with Lynch syndrome or sporadic MLH1 promoter hypermethylation.';}
+    if(on.braf){nodes.push('BRAF');title=on.mmr?'Serrated route with possible dMMR':'Serrated pathway';body='BRAF activation is associated with the serrated pathway and MAPK signalling. A subset of serrated-pathway tumours develops MLH1 promoter hypermethylation and dMMR; not all are MSI-high.';}
+    if(!nodes.length){title='No pathway alterations selected';body='Choose one or more events to build a simplified molecular route.';}
+    $('#pathwayResultTitle').textContent=title;$('#pathwayResult').textContent=body;
+    $('#pathwayTrack').innerHTML=nodes.map((n,i)=>`${i?'<i>→</i>':''}<span class="path-node active">${n}</span>`).join('')||'<span class="path-node">Select an event</span>';
+  }
+  $$('[data-mutation]').forEach(x=>x.addEventListener('change',updatePathway));
+  $('#resetMutations')?.addEventListener('click',()=>{$$('[data-mutation]').forEach(x=>x.checked=false);updatePathway();});
+  updatePathway();
+
+  // AJCC 8th edition broad anatomic stage-group mapping for colorectal carcinoma.
+  function updateTNM(){
+    const T=$('#tnmT').value, N=$('#tnmN').value, M=$('#tnmM').value;
+    let group='I', explanation='';
+    const tNum=T==='4a'||T==='4b'?4:+T;
+    const nGroup=N==='0'?0:(N.startsWith('1')?1:2);
+    if(M!=='0'){
+      group=M==='1a'?'IVA':(M==='1b'?'IVB':'IVC');
+      explanation=M==='1a'
+        ?'Distant metastasis is limited to one organ or site (without peritoneal metastasis). This is stage IVA.'
+        :M==='1b'
+          ?'Distant metastases involve more than one organ or site, without peritoneal surface metastasis. This is stage IVB.'
+          :'Peritoneal surface metastasis is present, with or without other distant organ or site involvement. This is stage IVC.';
+    } else if(nGroup===0){
+      if(tNum<=2){group='I';explanation='The tumour has invaded the submucosa (T1) or muscularis propria (T2), with no regional lymph-node or distant metastasis.';}
+      else if(T==='3'){group='IIA';explanation='The tumour has grown through the muscularis propria into pericolorectal tissues, without regional lymph-node or distant metastasis.';}
+      else if(T==='4a'){group='IIB';explanation='The tumour penetrates to the surface of the visceral peritoneum, without regional lymph-node or distant metastasis.';}
+      else {group='IIC';explanation='The tumour directly invades or adheres to adjacent organs or structures, without regional lymph-node or distant metastasis.';}
+    } else {
+      if(nGroup===1){
+        if(tNum<=2) group='IIIA';
+        else if(T==='4b') group='IIIC';
+        else group='IIIB';
+      } else {
+        if(T==='4b'||T==='4a'&&N==='2a') group='IIIC';
+        else if(T==='4a'&&N==='2b') group='IIIC';
+        else if(T==='3'&&N==='2b') group='IIIC';
+        else if(T==='3'&&N==='2a') group='IIIB';
+        else if(T==='2'&&N==='2a') group='IIIB';
+        else if(T==='1'&&N==='2a') group='IIIA';
+        else if(tNum<=2&&N==='2b') group='IIIB';
+        else group='IIIC';
+      }
+      explanation = group==='IIIA'
+        ?'Regional nodal disease is present but the primary tumour is relatively limited (T1–T2 with N1/N1c, or T1 with N2a).'
+        :group==='IIIB'
+          ?'The combination of local tumour extension and regional nodal involvement meets stage IIIB criteria.'
+          :'There is more extensive local tumour invasion and/or a higher regional lymph-node burden, meeting stage IIIC criteria.';
+    }
+    const tText={
+      '1':'T1 · Invades submucosa','2':'T2 · Invades muscularis propria','3':'T3 · Extends through muscularis propria',
+      '4a':'T4a · Reaches visceral peritoneal surface','4b':'T4b · Invades adjacent organs / structures'
+    }[T];
+    const nText={
+      '0':'N0 · No regional node metastasis','1a':'N1a · 1 positive regional node','1b':'N1b · 2–3 positive regional nodes',
+      '1c':'N1c · Tumour deposits, no positive regional nodes','2a':'N2a · 4–6 positive regional nodes','2b':'N2b · 7 or more positive regional nodes'
+    }[N];
+    const mText={
+      '0':'M0 · No distant metastasis','1a':'M1a · One distant organ / site','1b':'M1b · More than one distant organ / site',
+      '1c':'M1c · Peritoneal surface metastasis'
+    }[M];
+    $('#tnmStage').textContent='STAGE '+group;
+    $('#tnmSubstage').textContent='Stage '+group;
+    $('#tnmSummary').textContent=`T${T} · N${N} · M${M}`;
+    $('#tnmExplanation').textContent=explanation;
+    $('#tnmDefinition').textContent=`${tText}  |  ${nText}  |  ${mText}`;
+  }
+  ['tnmT','tnmN','tnmM'].forEach(id=>$('#'+id)?.addEventListener('change',updateTNM));
+  $('#tnmReset')?.addEventListener('click',()=>{$('#tnmT').value='1';$('#tnmN').value='0';$('#tnmM').value='0';updateTNM();});
+  updateTNM();
+
+  // Three-decision fictional diagnostic case.
+  const questions=[
+    {q:'Which investigation provides direct visualization and tissue for diagnosis?',opts:['CT abdomen and pelvis','Colonoscopy with biopsy','Serum CEA alone'],correct:1,why:'Correct. Colonoscopy allows direct visualization and biopsy for histopathological confirmation. CEA is not a diagnostic test.'},
+    {q:'Biopsy confirms adenocarcinoma. Which imaging is routinely used to assess distant spread?',opts:['CT chest, abdomen and pelvis','Plain abdominal X-ray only','Repeat CEA as the sole staging test'],correct:0,why:'Correct. CT of the chest, abdomen and pelvis is used to assess distant spread and establish disease extent.'},
+    {q:'If the primary tumour is in the rectum, which modality is especially useful for local staging?',opts:['Brain MRI','Pelvic MRI','Bone densitometry'],correct:1,why:'Correct. Pelvic MRI provides detailed local staging of rectal cancer, including the primary tumour and surrounding structures.'}
+  ];
+  let caseStep=0,casePassed=false;
+  function renderCase(){
+    const q=questions[caseStep];$('#caseQuestion').textContent=q.q;$('#caseOptions').innerHTML=q.opts.map((o,i)=>`<button type="button" data-answer="${i}">${o}</button>`).join('');
+    $('#caseFeedback').textContent='Select an answer to continue.';$('#caseNext').disabled=true;$('#caseNext').textContent=caseStep===2?'Finish case':'Continue case →';
+    $('.case-step').textContent=`DECISION 0${caseStep+1} / 03`;
+    $$('#caseOptions button').forEach(b=>b.addEventListener('click',()=>{
+      if(casePassed)return;const correct=+b.dataset.answer===q.correct;casePassed=true;
+      $$('#caseOptions button').forEach((x,i)=>{x.disabled=true;if(i===q.correct)x.classList.add('correct');else if(i===+b.dataset.answer&&!correct)x.classList.add('incorrect');});
+      $('#caseFeedback').textContent=(correct?'✓ ':'Not quite. ')+q.why;$('#caseNext').disabled=false;
+    }));
+  }
+  $('#caseNext')?.addEventListener('click',()=>{if(!casePassed)return;if(caseStep<2){caseStep++;casePassed=false;renderCase();}else{$('#caseQuestion').textContent='Case completed.';$('#caseOptions').innerHTML='';$('#caseFeedback').textContent='You completed the diagnostic sequence. In practice, diagnosis and staging are multidisciplinary and depend on the full clinical picture.';$('#caseNext').textContent='Restart case';$('#caseNext').disabled=false;$('#caseNext').onclick=()=>{caseStep=0;casePassed=false;renderCase();};}});
+  renderCase();
+})();
+</script>
+
+</body></html>
